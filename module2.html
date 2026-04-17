@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Module 2 – Finance & Projects | EEC Study Hub</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo"><div class="logo-icon">📊</div><span>EEC Study Hub</span></a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="module1.html">Module 1</a>
+      <a href="module2.html" class="active">Module 2</a>
+      <a href="module3.html">Module 3</a>
+      <a href="revision.html">Quick Revision</a>
+    </div>
+    <div class="nav-actions">
+      <div class="nav-search-wrap">
+        <span class="nav-search-icon">🔍</span>
+        <input class="nav-search" id="search-input" type="text" placeholder="Search topics…" />
+        <div id="search-results"></div>
+      </div>
+      <button class="btn-icon" id="bookmarks-btn">🔖 <span class="bookmark-count" id="bookmark-count">0</span></button>
+      <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    </div>
+  </div>
+</nav>
+<div class="mobile-nav" id="mobile-nav">
+  <div class="mobile-nav-logo">📊 EEC Study Hub</div>
+  <div class="mobile-nav-links">
+    <a href="index.html">🏠 Home</a>
+    <a href="module1.html">📘 Module 1</a>
+    <a href="module2.html">📗 Module 2</a>
+    <a href="module3.html">📙 Module 3</a>
+    <a href="revision.html">⚡ Quick Revision</a>
+  </div>
+</div>
+<div class="overlay" id="mobile-overlay"></div>
+
+<section class="page-hero" style="background:linear-gradient(135deg,#0c4a6e,#0891b2,#2563eb)">
+  <div class="hero-inner">
+    <div class="hero-badge">📗 Module 2</div>
+    <h1 class="hero-title">Finance, Projects<br/><span>&amp; Depreciation</span></h1>
+    <p class="hero-subtitle">Time Value of Money, NPV, IRR, Payback Period, and Depreciation methods (SLM &amp; DBM) — with solved examples.</p>
+  </div>
+</section>
+
+<div class="module-layout">
+  <aside class="sidebar">
+    <div class="sidebar-title">Topics in Module 2</div>
+    <nav class="sidebar-nav">
+      <a href="#tvm">💰 Time Value of Money</a>
+      <a href="#project-eval">📋 Project Evaluation</a>
+      <a href="#npv">📊 NPV</a>
+      <a href="#irr">📈 IRR</a>
+      <a href="#payback">⏱️ Payback Period</a>
+      <a href="#depreciation">🏚️ Depreciation</a>
+      <a href="#quiz">🧠 Quiz</a>
+    </nav>
+  </aside>
+
+  <div class="content-area">
+
+    <!-- ====== TVM ====== -->
+    <div class="topic-section" id="tvm">
+      <div class="topic-header">
+        <div class="topic-icon" style="background:var(--accent-light);color:var(--accent)">💰</div>
+        <div>
+          <div class="topic-tag">Topic 1</div>
+          <div class="topic-title">Time Value of Money (TVM)</div>
+        </div>
+        <button class="topic-bookmark" data-id="tvm" data-title="Time Value of Money (TVM)" data-module="Module 2">🔖 Bookmark</button>
+      </div>
+
+      <p class="topic-desc"><strong>Time Value of Money (TVM)</strong> is the concept that money available today is worth MORE than the same amount in the future. This is because money you have now can be invested and earn a return, creating more money in the future.</p>
+
+      <div class="formula-box">
+        <div class="formula">Future Value (FV) = PV × (1 + r)ⁿ</div>
+        <div class="formula">Present Value (PV) = FV / (1 + r)ⁿ</div>
+        <div class="formula-note">PV = Present Value | FV = Future Value | r = interest rate (decimal) | n = number of periods</div>
+      </div>
+
+      <div class="compare-grid">
+        <div class="compare-col blue">
+          <h4>Key TVM Concepts</h4>
+          <ul>
+            <li><strong>Present Value (PV):</strong> Current worth of a future sum</li>
+            <li><strong>Future Value (FV):</strong> Value of current asset at a specific future date</li>
+            <li><strong>Interest Rate (r):</strong> Rate used to grow money (compounding) or discount future cash flows</li>
+            <li><strong>Compounding:</strong> Earning interest on both principal AND previous interest</li>
+            <li><strong>Discounting:</strong> Finding PV from a future cash flow</li>
+          </ul>
+        </div>
+        <div class="compare-col green">
+          <h4>Why TVM Matters</h4>
+          <ul>
+            <li>Investment Appraisal (NPV, IRR)</li>
+            <li>Loan Evaluation (EMI calculations)</li>
+            <li>Retirement Planning</li>
+            <li>Project Decision Making</li>
+            <li>Comparing projects on equal temporal footing</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="key-points">
+        <div class="key-points-title">🌟 Key Factors Affecting TVM</div>
+        <ul>
+          <li><strong>Inflation:</strong> Reduces purchasing power of money over time</li>
+          <li><strong>Opportunity Cost:</strong> Potential return lost by not investing immediately</li>
+          <li><strong>Risk:</strong> Uncertainty that future cash flows may not be received</li>
+        </ul>
+      </div>
+
+      <div class="example-box">
+        <div class="example-title">📌 TVM Example</div>
+        <div class="example-content">
+          ₹100 crore invested at 10% per year for 5 years:<br/>
+          <strong>FV = 100 × (1.10)⁵ = ₹161.05 crore</strong><br/>
+          So ₹100 crore today = ₹161.05 crore after 5 years at 10% rate.
+        </div>
+      </div>
+
+      <div class="exam-tip">
+        <div class="exam-tip-title">📝 Exam Tip</div>
+        <p>TVM is the CORNERSTONE of Engineering Economics. Remember: "A rupee received today is worth more than a rupee received tomorrow." The discount rate = opportunity cost of capital.</p>
+      </div>
+    </div>
+
+    <!-- ====== PROJECT EVALUATION ====== -->
+    <div class="topic-section" id="project-eval">
+      <div class="topic-header">
+        <div class="topic-icon" style="background:var(--accent-light);color:var(--accent)">📋</div>
+        <div>
+          <div class="topic-tag">Topic 2</div>
+          <div class="topic-title">Project Evaluation – Overview</div>
+        </div>
+        <button class="topic-bookmark" data-id="project-eval" data-title="Project Evaluation Methods" data-module="Module 2">🔖 Bookmark</button>
+      </div>
+
+      <p class="topic-desc">Project evaluation is the examination of all costs and benefits of a project BEFORE work starts. Used to evaluate potential merits of an investment.</p>
+
+      <div class="key-points">
+        <div class="key-points-title">🌟 Project Evaluation Process</div>
+        <ul>
+          <li>Identification of profitable investment proposals</li>
+          <li>Screening and selection of right proposals</li>
+          <li>Evaluation on basis of profitability and risk</li>
+          <li>Establishing priorities – reject uneconomical proposals</li>
+          <li>Final approval and capital expenditure budget</li>
+          <li>Implementing proposal (project execution)</li>
+          <li>Review the performance of projects</li>
+        </ul>
+      </div>
+
+      <div class="formula-box">
+        <div class="formula">Methods: NPV | IRR | Payback Period | Discounted Payback | ARR | Profitability Index (PI)</div>
+        <div class="formula-note">Types of decisions: Accept/Reject | Mutually Exclusive Project | Capital Rationing</div>
+      </div>
+    </div>
+
+    <!-- ====== NPV ====== -->
+    <div class="topic-section" id="npv">
+      <div class="topic-header">
+        <div class="topic-icon" style="background:var(--success-light);color:var(--success)">📊</div>
+        <div>
+          <div class="topic-tag">Topic 3</div>
+          <div class="topic-title">Net Present Value (NPV)</div>
+        </div>
+        <button class="topic-bookmark" data-id="npv" data-title="Net Present Value (NPV)" data-module="Module 2">🔖 Bookmark</button>
+      </div>
+
+      <p class="topic-desc">NPV (also called Discounted Cash Flow method) is the difference between the <strong>Present Value of future cash inflows</strong> and the <strong>Present Value of cash outflows</strong> from an investment. It can be positive, zero, or negative.</p>
+
+      <div class="formula-box green">
+        <div class="formula">NPV = Total PV of Future Cash Inflows − Initial Investment</div>
+        <div class="formula">PV of Cash Inflow = Cash Inflow / (1 + r)ⁿ</div>
+        <div class="formula-note">r = discount rate (cost of capital) | n = year number</div>
+      </div>
+
+      <table class="styled-table">
+        <thead><tr><th>NPV Value</th><th>Decision</th><th>Meaning</th></tr></thead>
+        <tbody>
+          <tr><td style="color:var(--success)"><strong>NPV &gt; 0 (Positive)</strong></td><td>✅ ACCEPT</td><td>Project earns more than the required rate of return</td></tr>
+          <tr><td style="color:var(--text-light)"><strong>NPV = 0</strong></td><td>🔶 INDIFFERENT</td><td>Project earns exactly the required rate of return</td></tr>
+          <tr><td style="color:var(--danger)"><strong>NPV &lt; 0 (Negative)</strong></td><td>❌ REJECT</td><td>Project earns less than the required rate of return</td></tr>
+        </tbody>
+      </table>
+
+      <div class="example-box">
+        <div class="example-title">📌 Solved NPV Example</div>
+        <div class="example-content">
+          <strong>Problem:</strong> Initial investment = ₹8,320 thousand. Cash inflows: Year 1: ₹3,411 | Year 2: ₹4,070 | Year 3: ₹5,824 | Year 4: ₹2,065 + Salvage ₹900. Discount rate = 18%.<br/><br/>
+          <strong>PV Factors at 18%:</strong> Y1: 0.847 | Y2: 0.718 | Y3: 0.609 | Y4: 0.516<br/><br/>
+          <table class="styled-table" style="margin-top:0.5rem">
+            <thead><tr><th>Year</th><th>Cash Inflow</th><th>PV Factor (18%)</th><th>PV of Inflow</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>3,411</td><td>0.847</td><td>2,890.68</td></tr>
+              <tr><td>2</td><td>4,070</td><td>0.718</td><td>2,923.01</td></tr>
+              <tr><td>3</td><td>5,824</td><td>0.609</td><td>3,544.67</td></tr>
+              <tr><td>4</td><td>2,965 (incl. salvage)</td><td>0.516</td><td>1,529.31</td></tr>
+              <tr style="background:var(--success-light)"><td colspan="3"><strong>Total PV</strong></td><td><strong>10,888</strong></td></tr>
+            </tbody>
+          </table>
+          <strong>NPV = 10,888 − 8,320 = ₹2,568 thousand → ✅ ACCEPT (NPV > 0)</strong>
+        </div>
+      </div>
+
+      <div class="exam-tip">
+        <div class="exam-tip-title">📝 Exam Tips – NPV</div>
+        <ul>
+          <li>NPV considers time value of money – major advantage over simple methods.</li>
+          <li>When comparing projects, choose the one with HIGHER NPV.</li>
+          <li>Salvage value is also discounted back to present value.</li>
+          <li>PV Factor = 1/(1+r)ⁿ — memorize or use table.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ====== IRR ====== -->
+    <div class="topic-section" id="irr">
+      <div class="topic-header">
+        <div class="topic-icon" style="background:var(--primary-light);color:var(--primary)">📈</div>
+        <div>
+          <div class="topic-tag">Topic 4</div>
+          <div class="topic-title">Internal Rate of Return (IRR)</div>
+        </div>
+        <button class="topic-bookmark" data-id="irr" data-title="Internal Rate of Return (IRR)" data-module="Module 2">🔖 Bookmark</button>
+      </div>
+
+      <p class="topic-desc">IRR is the <strong>discount rate at which the NPV of an investment is ZERO</strong>. The company aims to generate a return higher than the minimum required rate (called the <strong>Hurdle Rate</strong>).</p>
+
+      <div class="formula-box">
+        <div class="formula">At IRR: NPV = 0</div>
+        <div class="formula">Decision Rule: Accept if IRR ≥ Hurdle Rate (minimum required rate)</div>
+        <div class="formula-note">When comparing projects, accept the one with HIGHEST IRR.</div>
+      </div>
+
+      <div class="key-points">
+        <div class="key-points-title">🌟 IRR Calculation – Hit and Trial Method</div>
+        <ul>
+          <li><strong>Step 1:</strong> Guess a value of K (discount rate) and calculate NPV.</li>
+          <li><strong>Step 2:</strong> If NPV ≈ 0 → IRR = K.</li>
+          <li><strong>Step 3:</strong> If NPV &gt; 0 → Increase K (we need a higher rate).</li>
+          <li><strong>Step 4:</strong> If NPV &lt; 0 → Decrease K (rate is too high).</li>
+          <li><strong>Step 5:</strong> Recalculate NPV at new K and repeat until NPV ≈ 0.</li>
+        </ul>
+      </div>
+
+      <div class="example-box">
+        <div class="example-title">📌 Solved IRR Example</div>
+        <div class="example-content">
+          <strong>Problem:</strong> Initial outflow = ₹2,13,000. Cash inflows: Y1: ₹65,200 | Y2: ₹96,000 | Y3: ₹73,100 | Y4: ₹55,400.<br/>
+          <br/>
+          Try K = 10% → NPV &gt; 0 (need to increase K)<br/>
+          Try K = 13% → NPV = 4,521 (still &gt; 0)<br/>
+          Try K = 14% → NPV = 204 (close to 0!)<br/>
+          Try K = 15% → NPV = −3,975 (crossed 0)<br/>
+          <br/>
+          <strong>∴ IRR ≈ 14%</strong> (NPV is closest to 0 at 14%)
+        </div>
+      </div>
+
+      <div class="compare-grid">
+        <div class="compare-col blue"><h4>NPV vs IRR</h4>
+          <ul>
+            <li>NPV: gives absolute rupee value of gain</li>
+            <li>IRR: gives rate of return (%)</li>
+            <li>NPV preferred when projects differ in scale</li>
+            <li>IRR easier to compare with cost of capital</li>
+          </ul>
+        </div>
+        <div class="compare-col green"><h4>IRR Decision Rules</h4>
+          <ul>
+            <li>Single project: Accept if IRR ≥ Hurdle Rate</li>
+            <li>Multiple projects: Choose highest IRR</li>
+            <li>IRR = Hurdle Rate → Break-even on cost of capital</li>
+            <li>IRR &lt; Hurdle Rate → Reject</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- ====== PAYBACK ====== -->
+    <div class="topic-section" id="payback">
+      <div class="topic-header">
+        <div class="topic-icon" style="background:var(--warning-light);color:var(--warning)">⏱️</div>
+        <div>
+          <div class="topic-tag">Topic 5</div>
+          <div class="topic-title">Payback Period</div>
+        </div>
+        <button class="topic-bookmark" data-id="payback" data-title="Payback Period" data-module="Module 2">🔖 Bookmark</button>
+      </div>
+
+      <p class="topic-desc">Payback Period is the time in which the initial outlay of an investment is expected to be recovered through the cash inflows generated by the investment.</p>
+
+      <div class="formula-box">
+        <div class="formula">Payback Period (Even Cash Flows) = Initial Investment / Annual Cash Inflow</div>
+        <div class="formula-note">For UNEVEN cash flows: Accumulate cash inflows year by year until the investment is recovered.</div>
+      </div>
+
+      <div class="example-box">
+        <div class="example-title">📌 Solved Example – Even Cash Flows</div>
+        <div class="example-content">
+          <strong>Problem:</strong> Initial Investment = ₹105 million. Net Cash Flows = ₹25 million/year for 7 years.<br/>
+          <strong>Payback Period = 105 / 25 = 4.2 years ✅</strong>
+        </div>
+      </div>
+
+      <div class="compare-grid">
+        <div class="compare-col blue"><h4>Advantages of Payback</h4>
+          <ul>
+            <li>Simple and easy to calculate</li>
+            <li>Focuses on liquidity</li>
+            <li>Useful for high-risk environments</li>
+            <li>Preferred when cash recovery speed matters</li>
+          </ul>
+        </div>
+        <div class="compare-col purple" style="--secondary:#dc2626;--secondary-light:#fee2e2"><h4>Disadvantages</h4>
+          <ul>
+            <li>Ignores time value of money</li>
+            <li>Ignores cash flows AFTER payback period</li>
+            <li>Does not measure profitability</li>
+            <li>Biased against long-term projects</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="exam-tip">
+        <div class="exam-tip-title">📝 Exam Tips</div>
+        <ul>
+          <li>Shorter payback = More preferred (recover money faster).</li>
+          <li>Discounted Payback Period accounts for time value of money (better than simple payback).</li>
+          <li>Projects with larger cash inflows in EARLIER periods are preferred.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ====== DEPRECIATION ====== -->
+    <div class="topic-section" id="depreciation">
+      <div class="topic-header">
+        <div class="topic-icon" style="background:#fee2e2;color:#dc2626">🏚️</div>
+        <div>
+          <div class="topic-tag">Topic 6</div>
+          <div class="topic-title">Depreciation – SLM &amp; DBM</div>
+        </div>
+        <button class="topic-bookmark" data-id="depreciation" data-title="Depreciation – SLM & DBM" data-module="Module 2">🔖 Bookmark</button>
+      </div>
+
+      <p class="topic-desc"><strong>Depreciation</strong> is the systematic allocation of the cost of a tangible fixed asset over its useful life. It represents the decrease in value of an asset due to usage and time. It is a <strong>non-cash expense</strong> that reduces the book value of assets.</p>
+
+      <div class="key-points">
+        <div class="key-points-title">🌟 Causes of Depreciation</div>
+        <ul>
+          <li><strong>Wear and Tear:</strong> Deterioration due to constant use</li>
+          <li><strong>Passage of Time:</strong> Exposure to natural forces (wind, rain)</li>
+          <li><strong>Obsolescence:</strong> Asset becomes outdated due to better technology</li>
+          <li><strong>Expiration of Legal Rights:</strong> Patents, leases expire</li>
+          <li><strong>Depletion:</strong> Exhaustion of natural resources (mines, oil wells)</li>
+        </ul>
+      </div>
+
+      <div class="formula-box">
+        <div class="formula">Key Terms:</div>
+        <div class="formula">Depreciable Amount = Original Cost − Salvage Value</div>
+        <div class="formula">Book Value = Original Cost − Accumulated Depreciation</div>
+        <div class="formula-note">Original Cost = Purchase price + installation + setup expenses</div>
+      </div>
+
+      <!-- SLM -->
+      <h4 style="margin:1.5rem 0 0.75rem;color:var(--dark)">Method 1: Straight Line Method (SLM)</h4>
+      <p class="topic-desc">The depreciable amount is written off <strong>equally every year</strong> over the estimated useful life of the asset.</p>
+
+      <div class="formula-box green">
+        <div class="formula">Annual Depreciation (SLM) = (Cost − Salvage Value) / Useful Life</div>
+        <div class="formula">Depreciation Rate % = (Annual Depreciation / Original Cost) × 100</div>
+      </div>
+
+      <div class="example-box">
+        <div class="example-title">📌 SLM Illustrated Example</div>
+        <div class="example-content">
+          Machine cost = ₹1,00,000 | Salvage Value = ₹10,000 | Life = 5 years<br/>
+          <strong>Depreciable Amount = ₹1,00,000 − ₹10,000 = ₹90,000</strong><br/>
+          <strong>Annual Depreciation = ₹90,000 / 5 = ₹18,000 per year</strong><br/>
+          Same ₹18,000 charged every year for 5 years.
+        </div>
+      </div>
+
+      <div class="example-box">
+        <div class="example-title">📌 SLM Exercise – ABC Ltd (from your notes)</div>
+        <div class="example-content">
+          Machine purchased 1st April 2023 for ₹2,40,000. Installation charges = ₹10,000. Salvage = ₹50,000. Life = 8 years.<br/>
+          <strong>Cost = ₹2,40,000 + ₹10,000 = ₹2,50,000</strong><br/>
+          <strong>Annual Depreciation = (₹2,50,000 − ₹50,000) / 8 = ₹25,000/year</strong>
+          <table class="styled-table" style="margin-top:0.75rem">
+            <thead><tr><th>Year</th><th>Cost</th><th>Depreciation</th><th>Accumulated Dep.</th><th>Book Value</th></tr></thead>
+            <tbody>
+              <tr><td>2023-24</td><td>2,50,000</td><td>25,000</td><td>25,000</td><td>2,25,000</td></tr>
+              <tr><td>2024-25</td><td>2,50,000</td><td>25,000</td><td>50,000</td><td>2,00,000</td></tr>
+              <tr><td>2025-26</td><td>2,50,000</td><td>25,000</td><td>75,000</td><td>1,75,000</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- DBM -->
+      <h4 style="margin:1.5rem 0 0.75rem;color:var(--dark)">Method 2: Diminishing Balance Method (DBM)</h4>
+      <p class="topic-desc">Also called <strong>Written Down Value (WDV)</strong> or Reducing Balance Method. Depreciation is calculated at a fixed percentage on the <strong>reducing book value</strong> each year — higher in early years, lower in later years.</p>
+
+      <div class="formula-box purple">
+        <div class="formula">Annual Depreciation (DBM) = Book Value × Rate%</div>
+        <div class="formula-note">Book value decreases each year → depreciation amount decreases each year. Book value NEVER becomes zero.</div>
+      </div>
+
+      <div class="example-box">
+        <div class="example-title">📌 DBM Illustrated Example</div>
+        <div class="example-content">
+          Machine cost = ₹1,00,000 | Rate = 20% p.a. | Life = 3 years
+          <table class="styled-table" style="margin-top:0.5rem">
+            <thead><tr><th>Year</th><th>Book Value (Start)</th><th>Depreciation (20%)</th><th>Book Value (End)</th></tr></thead>
+            <tbody>
+              <tr><td>Year 1</td><td>₹1,00,000</td><td>₹20,000</td><td>₹80,000</td></tr>
+              <tr><td>Year 2</td><td>₹80,000</td><td>₹16,000</td><td>₹64,000</td></tr>
+              <tr><td>Year 3</td><td>₹64,000</td><td>₹12,800</td><td>₹51,200</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- SLM vs DBM -->
+      <h4 style="margin:1.25rem 0 0.75rem;color:var(--dark)">⚖️ SLM vs DBM Comparison</h4>
+      <table class="styled-table">
+        <thead><tr><th>Feature</th><th>SLM</th><th>DBM</th></tr></thead>
+        <tbody>
+          <tr><td>Annual Charge</td><td>Equal every year</td><td>Decreasing every year</td></tr>
+          <tr><td>Calculation</td><td>(Cost − Salvage) / Life</td><td>Book Value × Rate%</td></tr>
+          <tr><td>Book Value</td><td>Reaches Salvage Value at end</td><td>Never becomes zero</td></tr>
+          <tr><td>Tax Benefit</td><td>Uniform</td><td>Higher in initial years (better)</td></tr>
+          <tr><td>Best For</td><td>Assets with uniform usage</td><td>Assets with high early productivity</td></tr>
+          <tr><td>Complexity</td><td>Simple</td><td>Slightly complex</td></tr>
+        </tbody>
+      </table>
+
+      <div class="exam-tip">
+        <div class="exam-tip-title">📝 Must-Know for Exam</div>
+        <ul>
+          <li>SLM = Equal charge every year | DBM = Decreasing charge every year</li>
+          <li>SLM: Book value reaches salvage value at end of life.</li>
+          <li>DBM: Book value NEVER becomes zero.</li>
+          <li>Depreciation is a NON-CASH expense.</li>
+          <li>Depreciable Amount = Cost − Salvage Value (for SLM)</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- QUIZ -->
+    <div class="quiz-section" id="quiz">
+      <div class="quiz-header">
+        <div class="quiz-icon">🧠</div>
+        <div><div class="quiz-title">Module 2 Quiz</div><div class="quiz-subtitle">Finance, Projects &amp; Depreciation – 10 MCQs</div></div>
+      </div>
+      <div id="quiz-container">Loading quiz…</div>
+    </div>
+
+  </div>
+</div>
+
+<div class="bookmarks-panel" id="bookmarks-panel">
+  <div class="bookmarks-panel-header">
+    <div class="bookmarks-panel-title">🔖 My Bookmarks</div>
+    <button class="close-btn" id="close-bookmarks">✕</button>
+  </div>
+  <div id="bookmarks-list"></div>
+</div>
+<div class="overlay" id="overlay"></div>
+
+<footer>
+  <div><strong>Engineering Economics &amp; Costing</strong> — Module 2 | EEC Study Hub</div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+const m2Quiz = [
+  {
+    question: "Time Value of Money (TVM) states that:",
+    options: ["Future money is worth more than present money", "Present money is worth more than future money", "Money has equal value at all times", "Interest rates don't affect value of money"],
+    correct: 1,
+    explanation: "Money today is worth more because it can be invested and earn returns, creating more money in the future."
+  },
+  {
+    question: "The formula for Future Value (FV) is:",
+    options: ["FV = PV / (1 + r)ⁿ", "FV = PV × (1 + r)ⁿ", "FV = PV − r × n", "FV = PV + n/r"],
+    correct: 1,
+    explanation: "FV = PV × (1+r)ⁿ where r = interest rate and n = number of periods."
+  },
+  {
+    question: "NPV rule: Accept a project if:",
+    options: ["NPV < 0", "NPV = 0", "NPV > 0", "NPV > 100"],
+    correct: 2,
+    explanation: "Accept when NPV > 0 (positive) — the project earns more than the required rate of return."
+  },
+  {
+    question: "IRR is the discount rate at which:",
+    options: ["NPV is maximum", "NPV = 0", "Payback period = 1", "Cash inflows = Cash outflows without discounting"],
+    correct: 1,
+    explanation: "IRR = Internal Rate of Return is the discount rate that makes NPV exactly equal to zero."
+  },
+  {
+    question: "Payback Period formula (even cash flows):",
+    options: ["PBP = Annual Cash Flow / Investment", "PBP = Investment × Annual Cash Flow", "PBP = Investment / Annual Cash Flow", "PBP = NPV / Cash Flow"],
+    correct: 2,
+    explanation: "Payback Period = Initial Investment / Annual Cash Inflow (for even/uniform cash flows)."
+  },
+  {
+    question: "In SLM (Straight Line Method), annual depreciation is:",
+    options: ["Increasing each year", "Decreasing each year", "Equal (same) each year", "Variable based on usage"],
+    correct: 2,
+    explanation: "SLM charges the same (equal) depreciation amount every year over the asset's useful life."
+  },
+  {
+    question: "DBM depreciation is calculated on:",
+    options: ["Original Cost", "Salvage Value", "Remaining/Reducing Book Value", "Total cost minus all previous depreciation"],
+    correct: 2,
+    explanation: "DBM (Diminishing Balance Method) applies a fixed rate % on the REDUCING book value each year."
+  },
+  {
+    question: "Machine cost = ₹50,000 | Salvage = ₹5,000 | Life = 5 years. Annual SLM depreciation = ?",
+    options: ["₹10,000", "₹9,000", "₹45,000", "₹5,000"],
+    correct: 1,
+    explanation: "(₹50,000 − ₹5,000) / 5 = ₹45,000 / 5 = ₹9,000 per year."
+  },
+  {
+    question: "Which method never reduces book value to zero?",
+    options: ["SLM", "DBM (WDV)", "Both SLM and DBM", "Neither"],
+    correct: 1,
+    explanation: "DBM (Written Down Value method) applies % on reducing balance — book value approaches but never reaches zero."
+  },
+  {
+    question: "Compounding means:",
+    options: ["Earning interest only on principal", "Reducing debt over time", "Earning interest on both principal AND accumulated interest", "Paying interest in advance"],
+    correct: 2,
+    explanation: "Compounding = earning interest on both the original principal AND the previously earned interest (interest on interest)."
+  }
+];
+
+document.addEventListener('DOMContentLoaded', () => {
+  initQuiz(m2Quiz);
+});
+</script>
+</body>
+</html>

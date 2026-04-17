@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Engineering Economics & Costing – Study Hub</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <div class="logo-icon">📊</div>
+      <span>EEC Study Hub</span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="module1.html">Module 1</a>
+      <a href="module2.html">Module 2</a>
+      <a href="module3.html">Module 3</a>
+      <a href="revision.html">Quick Revision</a>
+    </div>
+    <div class="nav-actions">
+      <div class="nav-search-wrap">
+        <span class="nav-search-icon">🔍</span>
+        <input class="nav-search" id="search-input" type="text" placeholder="Search topics…" />
+        <div id="search-results"></div>
+      </div>
+      <button class="btn-icon" id="bookmarks-btn" title="Bookmarks">
+        🔖 <span class="bookmark-count" id="bookmark-count">0</span>
+      </button>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Nav -->
+<div class="mobile-nav" id="mobile-nav">
+  <div class="mobile-nav-logo">📊 EEC Study Hub</div>
+  <div class="mobile-nav-links">
+    <a href="index.html">🏠 Home</a>
+    <a href="module1.html">📘 Module 1 – Basics & Markets</a>
+    <a href="module2.html">📗 Module 2 – Finance & Projects</a>
+    <a href="module3.html">📙 Module 3 – Cost & Banking</a>
+    <a href="revision.html">⚡ Quick Revision</a>
+  </div>
+</div>
+<div class="overlay" id="mobile-overlay"></div>
+
+<!-- ===== HERO ===== -->
+<section class="page-hero">
+  <div class="hero-inner">
+    <div class="hero-badge">🎓 Engineering Economics &amp; Costing</div>
+    <h1 class="hero-title">Your Complete<br/><span>Exam Study Hub</span></h1>
+    <p class="hero-subtitle">All formulas, concepts, examples, and quiz questions from your syllabus — organized for quick revision before exams.</p>
+    <div class="hero-stats">
+      <div class="hero-stat"><div class="hero-stat-num">3</div><div class="hero-stat-label">Modules</div></div>
+      <div class="hero-stat"><div class="hero-stat-num">20+</div><div class="hero-stat-label">Topics</div></div>
+      <div class="hero-stat"><div class="hero-stat-num">50+</div><div class="hero-stat-label">Formulas</div></div>
+      <div class="hero-stat"><div class="hero-stat-num">60+</div><div class="hero-stat-label">MCQs</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== QUICK STATS ===== -->
+<div style="padding: 1.25rem 0; background: white; border-bottom: 1px solid var(--border);">
+  <div class="stats-row">
+    <div class="stat-card">
+      <div class="stat-icon" style="background:#dbeafe;color:#2563eb">📘</div>
+      <div><div class="stat-num">Module 1</div><div class="stat-label">Economics Basics</div></div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-icon" style="background:#cffafe;color:#0891b2">📗</div>
+      <div><div class="stat-num">Module 2</div><div class="stat-label">Finance & Projects</div></div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-icon" style="background:#dcfce7;color:#16a34a">📙</div>
+      <div><div class="stat-num">Module 3</div><div class="stat-label">Cost & Banking</div></div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-icon" style="background:#fef3c7;color:#d97706">⚡</div>
+      <div><div class="stat-num">Revision</div><div class="stat-label">Quick Flashcards</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== MODULES SECTION ===== -->
+<section class="section">
+  <div class="container">
+    <div class="section-title">📚 Study Modules</div>
+    <div class="section-subtitle">Click any module to start studying. All content from your uploaded files.</div>
+    <div class="grid-3">
+
+      <!-- Module 1 -->
+      <div class="module-card m1" onclick="location.href='module1.html'">
+        <div class="module-icon">📘</div>
+        <div class="module-number">Module 1</div>
+        <div class="module-title">Economics Basics &amp; Markets</div>
+        <div class="module-topics">
+          <div class="topic-chip">Engineering Economics – Nature &amp; Scope</div>
+          <div class="topic-chip">Micro vs Macro Economics</div>
+          <div class="topic-chip">Demand &amp; Supply Analysis</div>
+          <div class="topic-chip">Elasticity (Price, Income, Supply)</div>
+          <div class="topic-chip">Production Theory – Short Run</div>
+        </div>
+        <div class="module-cta">
+          <span>→ Start Module 1</span>
+          <span style="font-size:0.78rem;color:var(--text-light)">5 Topics · 20 MCQs</span>
+        </div>
+      </div>
+
+      <!-- Module 2 -->
+      <div class="module-card m2" onclick="location.href='module2.html'">
+        <div class="module-icon" style="background:var(--accent-light);color:var(--accent)">📗</div>
+        <div class="module-number">Module 2</div>
+        <div class="module-title">Finance, Projects &amp; Depreciation</div>
+        <div class="module-topics">
+          <div class="topic-chip">Time Value of Money (TVM)</div>
+          <div class="topic-chip">Net Present Value (NPV)</div>
+          <div class="topic-chip">Internal Rate of Return (IRR)</div>
+          <div class="topic-chip">Payback Period</div>
+          <div class="topic-chip">Depreciation – SLM &amp; DBM</div>
+        </div>
+        <div class="module-cta">
+          <span>→ Start Module 2</span>
+          <span style="font-size:0.78rem;color:var(--text-light)">5 Topics · 20 MCQs</span>
+        </div>
+      </div>
+
+      <!-- Module 3 -->
+      <div class="module-card m3" onclick="location.href='module3.html'">
+        <div class="module-icon" style="background:var(--success-light);color:var(--success)">📙</div>
+        <div class="module-number">Module 3</div>
+        <div class="module-title">Cost, BEP &amp; Indian Banking</div>
+        <div class="module-topics">
+          <div class="topic-chip">Cost Concepts &amp; Cost Sheet</div>
+          <div class="topic-chip">Fixed vs Variable Costs</div>
+          <div class="topic-chip">Break-Even Analysis (BEP)</div>
+          <div class="topic-chip">Contribution &amp; P/V Ratio</div>
+          <div class="topic-chip">Indian Banking System (RBI)</div>
+        </div>
+        <div class="module-cta">
+          <span>→ Start Module 3</span>
+          <span style="font-size:0.78rem;color:var(--text-light)">5 Topics · 20 MCQs</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== KEY FORMULAS PREVIEW ===== -->
+<section class="section" style="background:white;border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
+  <div class="container">
+    <div class="section-title">🔑 Must-Know Formulas</div>
+    <div class="section-subtitle">Quick reference – the most important formulas for your exam</div>
+    <div class="grid-4">
+      <div style="background:var(--primary-light);border-radius:var(--radius-sm);padding:1rem;">
+        <div style="font-size:0.75rem;font-weight:700;color:var(--primary);text-transform:uppercase;margin-bottom:0.5rem">BEP</div>
+        <div style="font-family:monospace;font-size:0.9rem;font-weight:700;color:var(--dark)">BEP (Units) = FC / Contribution per unit</div>
+      </div>
+      <div style="background:var(--accent-light);border-radius:var(--radius-sm);padding:1rem;">
+        <div style="font-size:0.75rem;font-weight:700;color:var(--accent);text-transform:uppercase;margin-bottom:0.5rem">NPV</div>
+        <div style="font-family:monospace;font-size:0.9rem;font-weight:700;color:var(--dark)">NPV = ΣPV of Inflows − Initial Investment</div>
+      </div>
+      <div style="background:var(--success-light);border-radius:var(--radius-sm);padding:1rem;">
+        <div style="font-size:0.75rem;font-weight:700;color:var(--success);text-transform:uppercase;margin-bottom:0.5rem">SLM</div>
+        <div style="font-family:monospace;font-size:0.9rem;font-weight:700;color:var(--dark)">Depreciation = (Cost − Salvage) / Useful Life</div>
+      </div>
+      <div style="background:var(--secondary-light);border-radius:var(--radius-sm);padding:1rem;">
+        <div style="font-size:0.75rem;font-weight:700;color:var(--secondary);text-transform:uppercase;margin-bottom:0.5rem">Elasticity</div>
+        <div style="font-family:monospace;font-size:0.9rem;font-weight:700;color:var(--dark)">Ed = %ΔQd / %ΔP</div>
+      </div>
+      <div style="background:var(--warning-light);border-radius:var(--radius-sm);padding:1rem;">
+        <div style="font-size:0.75rem;font-weight:700;color:var(--warning);text-transform:uppercase;margin-bottom:0.5rem">P/V Ratio</div>
+        <div style="font-family:monospace;font-size:0.9rem;font-weight:700;color:var(--dark)">PV Ratio = Contribution / Sales × 100</div>
+      </div>
+      <div style="background:var(--danger-light);border-radius:var(--radius-sm);padding:1rem;">
+        <div style="font-size:0.75rem;font-weight:700;color:var(--danger);text-transform:uppercase;margin-bottom:0.5rem">DBM</div>
+        <div style="font-family:monospace;font-size:0.9rem;font-weight:700;color:var(--dark)">Depreciation = Book Value × Rate%</div>
+      </div>
+      <div style="background:#f0fdf4;border-radius:var(--radius-sm);padding:1rem;">
+        <div style="font-size:0.75rem;font-weight:700;color:#16a34a;text-transform:uppercase;margin-bottom:0.5rem">Payback</div>
+        <div style="font-family:monospace;font-size:0.9rem;font-weight:700;color:var(--dark)">Payback = Investment / Annual Cash Flow</div>
+      </div>
+      <div style="background:#faf5ff;border-radius:var(--radius-sm);padding:1rem;">
+        <div style="font-size:0.75rem;font-weight:700;color:#7c3aed;text-transform:uppercase;margin-bottom:0.5rem">FV / PV</div>
+        <div style="font-family:monospace;font-size:0.9rem;font-weight:700;color:var(--dark)">FV = PV × (1 + r)ⁿ</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== QUICK ACTIONS ===== -->
+<section class="section">
+  <div class="container">
+    <div class="section-title">🚀 Quick Actions</div>
+    <div class="grid-3">
+      <div style="background:white;border:1px solid var(--border);border-radius:var(--radius);padding:1.5rem;text-align:center;box-shadow:var(--card-shadow);cursor:pointer" onclick="location.href='revision.html'">
+        <div style="font-size:2.5rem;margin-bottom:0.75rem">⚡</div>
+        <div style="font-size:1.1rem;font-weight:800;color:var(--dark);margin-bottom:0.4rem">Quick Revision</div>
+        <div style="font-size:0.88rem;color:var(--text-light)">All key points summarized for last-minute prep</div>
+        <div class="btn btn-primary" style="margin-top:1rem;justify-content:center;width:100%">Revise Now</div>
+      </div>
+      <div style="background:white;border:1px solid var(--border);border-radius:var(--radius);padding:1.5rem;text-align:center;box-shadow:var(--card-shadow);cursor:pointer" onclick="location.href='module1.html#quiz'">
+        <div style="font-size:2.5rem;margin-bottom:0.75rem">🧠</div>
+        <div style="font-size:1.1rem;font-weight:800;color:var(--dark);margin-bottom:0.4rem">Practice Quiz</div>
+        <div style="font-size:0.88rem;color:var(--text-light)">Test yourself with 60+ MCQs across all modules</div>
+        <div class="btn btn-outline" style="margin-top:1rem;justify-content:center;width:100%">Take Quiz</div>
+      </div>
+      <div style="background:white;border:1px solid var(--border);border-radius:var(--radius);padding:1.5rem;text-align:center;box-shadow:var(--card-shadow)">
+        <div style="font-size:2.5rem;margin-bottom:0.75rem">📌</div>
+        <div style="font-size:1.1rem;font-weight:800;color:var(--dark);margin-bottom:0.4rem">My Bookmarks</div>
+        <div style="font-size:0.88rem;color:var(--text-light)">Save important topics for later review</div>
+        <button class="btn btn-outline" onclick="document.getElementById('bookmarks-btn').click()" style="margin-top:1rem;justify-content:center;width:100%">View Bookmarks</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BOOKMARKS PANEL ===== -->
+<div class="bookmarks-panel" id="bookmarks-panel">
+  <div class="bookmarks-panel-header">
+    <div class="bookmarks-panel-title">🔖 My Bookmarks</div>
+    <button class="close-btn" id="close-bookmarks">✕</button>
+  </div>
+  <div id="bookmarks-list"></div>
+</div>
+<div class="overlay" id="overlay"></div>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div style="max-width:600px;margin:0 auto">
+    <div style="font-size:1.25rem;margin-bottom:0.5rem">📊 EEC Study Hub</div>
+    <p><strong>Engineering Economics &amp; Costing</strong> — Built for exam success</p>
+    <p style="margin-top:0.5rem;font-size:0.82rem">All content sourced from your uploaded course files. Study smart. ✨</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

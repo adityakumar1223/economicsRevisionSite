@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quick Revision | EEC Study Hub</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    .formula-quick {
+      font-family: monospace; font-size: 0.9rem; font-weight: 700;
+      background: var(--primary-light); color: var(--primary);
+      padding: 0.35rem 0.65rem; border-radius: 6px; display: inline-block;
+      margin: 0.2rem 0;
+    }
+    .chip-tag {
+      display: inline-block; background: var(--warning-light); color: var(--warning);
+      border-radius: 20px; padding: 0.2rem 0.65rem; font-size: 0.75rem; font-weight: 700;
+      margin-bottom: 0.65rem;
+    }
+    .rev-card { background: white; border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem; box-shadow: var(--card-shadow); }
+    .rev-card h3 { font-size: 1.05rem; font-weight: 800; color: var(--dark); margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; border-bottom: 2px solid var(--border); padding-bottom: 0.65rem; }
+    .rev-item { font-size: 0.87rem; padding: 0.3rem 0 0.3rem 1.2rem; position: relative; border-bottom: 1px dashed var(--border); }
+    .rev-item:last-child { border-bottom: none; }
+    .rev-item::before { content: '⚡'; position: absolute; left: 0; }
+    .formula-grid { display: grid; gap: 0.5rem; }
+    .formula-row { display: flex; justify-content: space-between; align-items: center; font-size: 0.85rem; padding: 0.4rem 0; border-bottom: 1px dashed var(--border); flex-wrap: wrap; gap: 0.25rem; }
+    .formula-row:last-child { border-bottom: none; }
+    .formula-row span:first-child { font-weight: 600; color: var(--text); }
+    .formula-row code { font-family: monospace; font-size: 0.82rem; background: var(--bg); padding: 0.2rem 0.45rem; border-radius: 4px; color: var(--primary); font-weight: 700; }
+    .all-quiz-section { background: white; border: 1px solid var(--border); border-radius: var(--radius); padding: 2rem; box-shadow: var(--card-shadow); margin-top: 1.5rem; }
+  </style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo"><div class="logo-icon">📊</div><span>EEC Study Hub</span></a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="module1.html">Module 1</a>
+      <a href="module2.html">Module 2</a>
+      <a href="module3.html">Module 3</a>
+      <a href="revision.html" class="active">Quick Revision</a>
+    </div>
+    <div class="nav-actions">
+      <div class="nav-search-wrap">
+        <span class="nav-search-icon">🔍</span>
+        <input class="nav-search" id="search-input" type="text" placeholder="Search topics…" />
+        <div id="search-results"></div>
+      </div>
+      <button class="btn-icon" id="bookmarks-btn">🔖 <span class="bookmark-count" id="bookmark-count">0</span></button>
+      <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    </div>
+  </div>
+</nav>
+<div class="mobile-nav" id="mobile-nav">
+  <div class="mobile-nav-logo">📊 EEC Study Hub</div>
+  <div class="mobile-nav-links">
+    <a href="index.html">🏠 Home</a>
+    <a href="module1.html">📘 Module 1</a>
+    <a href="module2.html">📗 Module 2</a>
+    <a href="module3.html">📙 Module 3</a>
+    <a href="revision.html">⚡ Quick Revision</a>
+  </div>
+</div>
+<div class="overlay" id="mobile-overlay"></div>
+
+<section class="page-hero" style="background:linear-gradient(135deg,#1e1b4b,#4f46e5,#7c3aed)">
+  <div class="hero-inner">
+    <div class="hero-badge">⚡ Quick Revision</div>
+    <h1 class="hero-title">Last-Minute<br/><span>Exam Prep</span></h1>
+    <p class="hero-subtitle">All key formulas, concepts, and exam points from all 3 modules — summarized for lightning-fast revision.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-title">🔑 Master Formula Sheet</div>
+    <div class="section-subtitle">All important formulas in one place — don't miss any!</div>
+    <div class="rev-card" style="margin-bottom:1.5rem">
+      <h3>📐 Complete Formula Reference</h3>
+      <div class="formula-grid">
+        <div class="formula-row"><span>Price Elasticity of Demand</span><code>Ed = %ΔQd / %ΔP</code></div>
+        <div class="formula-row"><span>Income Elasticity of Demand</span><code>Ei = %ΔQd / %ΔY</code></div>
+        <div class="formula-row"><span>Price Elasticity of Supply</span><code>Es = %ΔQs / %ΔP</code></div>
+        <div class="formula-row"><span>Total Product Relation</span><code>TP = AP × L</code></div>
+        <div class="formula-row"><span>Marginal Product</span><code>MP = ΔTP / ΔL</code></div>
+        <div class="formula-row"><span>Average Product</span><code>AP = TP / L</code></div>
+        <div class="formula-row"><span>Future Value (TVM)</span><code>FV = PV × (1 + r)ⁿ</code></div>
+        <div class="formula-row"><span>Present Value (TVM)</span><code>PV = FV / (1 + r)ⁿ</code></div>
+        <div class="formula-row"><span>Net Present Value</span><code>NPV = ΣPV of Inflows − Initial Investment</code></div>
+        <div class="formula-row"><span>Payback Period (Even)</span><code>PBP = Investment / Annual Cash Flow</code></div>
+        <div class="formula-row"><span>Depreciation – SLM</span><code>Dep = (Cost − Salvage) / Useful Life</code></div>
+        <div class="formula-row"><span>Depreciation – DBM</span><code>Dep = Book Value × Rate%</code></div>
+        <div class="formula-row"><span>Total Cost</span><code>TC = TFC + TVC</code></div>
+        <div class="formula-row"><span>Average Cost</span><code>AC = TC / Q</code></div>
+        <div class="formula-row"><span>Marginal Cost</span><code>MC = ΔTC / ΔQ</code></div>
+        <div class="formula-row"><span>Contribution</span><code>Contribution = Sales − Variable Cost</code></div>
+        <div class="formula-row"><span>P/V Ratio</span><code>PV Ratio = Contribution / Sales × 100</code></div>
+        <div class="formula-row"><span>BEP (Units)</span><code>BEP = Fixed Cost / Contribution per unit</code></div>
+        <div class="formula-row"><span>BEP (₹ Sales)</span><code>BEP = Fixed Cost / P/V Ratio</code></div>
+        <div class="formula-row"><span>BEP (% Capacity)</span><code>BEP = Fixed Cost / Total Contribution</code></div>
+        <div class="formula-row"><span>Margin of Safety</span><code>MOS = Actual Sales − BEP Sales</code></div>
+        <div class="formula-row"><span>Desired Sales</span><code>= (FC + Desired Profit) / PV Ratio</code></div>
+        <div class="formula-row"><span>Depreciable Amount</span><code>= Original Cost − Salvage Value</code></div>
+        <div class="formula-row"><span>Book Value</span><code>= Cost − Accumulated Depreciation</code></div>
+      </div>
+    </div>
+
+    <!-- ===== Module-wise Cards ===== -->
+    <div class="section-title" style="margin-top:2rem">📋 Module-wise Key Points</div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.25rem;margin-top:1rem">
+
+      <!-- Module 1 -->
+      <div class="rev-card">
+        <h3>📘 Module 1 – Basics &amp; Markets</h3>
+        <div class="chip-tag">Engineering Economics</div>
+        <div class="rev-item">Engineering Economics = Economic principles applied to engineering decisions</div>
+        <div class="rev-item">Key: Quantitative, Forward-looking, Comparative, Multi-disciplinary</div>
+        <div class="rev-item">Sunk Cost = Ignore. Opportunity Cost = Include in NPV</div>
+        <div class="rev-item">Capital Cost = Upfront | Operating Cost = Recurring/Annual</div>
+        <br/>
+        <div class="chip-tag">Demand &amp; Supply</div>
+        <div class="rev-item">Law of Demand: ↑Price → ↓QD (Inverse relationship)</div>
+        <div class="rev-item">Law of Supply: ↑Price → ↑QS (Direct relationship)</div>
+        <div class="rev-item">Equilibrium: QD = QS → Market clears, no surplus/shortage</div>
+        <div class="rev-item">Demand shifts: income, tastes, related prices, population, expectations</div>
+        <br/>
+        <div class="chip-tag">Elasticity</div>
+        <div class="rev-item">Ed > 1 = Elastic (luxury) | Ed < 1 = Inelastic (necessities)</div>
+        <div class="rev-item">Ed = 0 = Perfectly inelastic | Ed = ∞ = Perfectly elastic</div>
+        <div class="rev-item">More substitutes → more elastic | Necessity → inelastic</div>
+        <div class="rev-item">Supply elasticity is always POSITIVE</div>
+        <br/>
+        <div class="chip-tag">Production Theory</div>
+        <div class="rev-item">Short Run: Some factors fixed | Long Run: ALL factors variable</div>
+        <div class="rev-item">Stage II is rational: AP > MP, both positive and falling</div>
+        <div class="rev-item">At max TP: MP = 0 | Stage III: MP < 0 (avoid)</div>
+        <div class="rev-item">At junction of Stage I & II: MP = AP</div>
+      </div>
+
+      <!-- Module 2 -->
+      <div class="rev-card">
+        <h3>📗 Module 2 – Finance &amp; Projects</h3>
+        <div class="chip-tag">TVM</div>
+        <div class="rev-item">Money today > same money in future (due to earning potential)</div>
+        <div class="rev-item">FV = PV × (1+r)ⁿ | PV = FV / (1+r)ⁿ</div>
+        <div class="rev-item">Factors: Inflation (erodes), Opportunity cost, Risk</div>
+        <div class="rev-item">Compounding = interest on interest</div>
+        <br/>
+        <div class="chip-tag">NPV</div>
+        <div class="rev-item">NPV > 0 → Accept | NPV < 0 → Reject | NPV = 0 → Indifferent</div>
+        <div class="rev-item">Considers Time Value of Money (main advantage)</div>
+        <div class="rev-item">Compare projects: choose HIGHER NPV</div>
+        <div class="rev-item">Salvage value also discounted back to PV</div>
+        <br/>
+        <div class="chip-tag">IRR</div>
+        <div class="rev-item">IRR = discount rate where NPV = 0</div>
+        <div class="rev-item">Accept if IRR ≥ Hurdle Rate (min required return)</div>
+        <div class="rev-item">Calculated by Hit and Trial method</div>
+        <div class="rev-item">Compare projects: choose HIGHER IRR</div>
+        <br/>
+        <div class="chip-tag">Depreciation</div>
+        <div class="rev-item">SLM = Equal charge each year: (Cost − Salvage) / Life</div>
+        <div class="rev-item">DBM = Decreasing charge: Book Value × Rate%</div>
+        <div class="rev-item">DBM book value NEVER becomes zero</div>
+        <div class="rev-item">Depreciation = Non-cash expense</div>
+        <div class="rev-item">DBM gives tax advantage in early years</div>
+      </div>
+
+      <!-- Module 3 -->
+      <div class="rev-card">
+        <h3>📙 Module 3 – Cost, BEP &amp; Banking</h3>
+        <div class="chip-tag">Cost Concepts</div>
+        <div class="rev-item">Fixed Cost → constant regardless of output (Rent, Insurance)</div>
+        <div class="rev-item">Variable Cost → changes with output (Raw Material, Labour)</div>
+        <div class="rev-item">TC = TFC + TVC | AC = TC/Q | MC = ΔTC/ΔQ</div>
+        <div class="rev-item">AFC always decreases as output increases</div>
+        <br/>
+        <div class="chip-tag">Cost Sheet Order</div>
+        <div class="rev-item">Prime Cost = Direct Material + Direct Labour + Direct Expenses</div>
+        <div class="rev-item">Works Cost = Prime Cost + Factory Overheads ± WIP</div>
+        <div class="rev-item">Cost of Production = Works Cost + Admin Overheads</div>
+        <div class="rev-item">Cost of Sales = Cost of Goods Sold + Selling Overheads</div>
+        <div class="rev-item">Selling Price = Total Cost + Profit</div>
+        <br/>
+        <div class="chip-tag">Break-Even Analysis</div>
+        <div class="rev-item">Contribution = Sales − Variable Cost (NOT profit!)</div>
+        <div class="rev-item">P/V Ratio = Contribution / Sales × 100 (higher = better)</div>
+        <div class="rev-item">BEP = Fixed Cost / Contribution per unit (in units)</div>
+        <div class="rev-item">Margin of Safety = Actual Sales − BEP Sales</div>
+        <br/>
+        <div class="chip-tag">Banking</div>
+        <div class="rev-item">RBI established 1 April 1935, nationalised 1949</div>
+        <div class="rev-item">RRBs owned: Central Govt 50% + State 15% + Sponsor Bank 35%</div>
+        <div class="rev-item">Co-op banks work on "No profit, No loss" basis</div>
+        <div class="rev-item">RBI functions: Issue notes, Banker of banks, Lender of last resort</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== ALL-IN-ONE QUIZ ===== -->
+<section class="section" style="background:var(--bg);border-top:1px solid var(--border)">
+  <div class="container">
+    <div class="section-title">🧠 Final Revision Quiz</div>
+    <div class="section-subtitle">30 mixed MCQs covering all modules – best for last-day practice!</div>
+    <div class="quiz-section" id="quiz">
+      <div class="quiz-header">
+        <div class="quiz-icon">🎯</div>
+        <div><div class="quiz-title">All-Module Final Quiz</div><div class="quiz-subtitle">30 questions from all topics</div></div>
+      </div>
+      <div id="quiz-container">Loading quiz…</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== EXAM TIPS ===== -->
+<section class="section">
+  <div class="container">
+    <div class="section-title">📝 Top Exam Tips</div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem">
+      <div class="exam-tip">
+        <div class="exam-tip-title">⚡ Most Asked in Module 1</div>
+        <ul>
+          <li>Define Law of Demand &amp; explain with diagram</li>
+          <li>Types of Price Elasticity with examples</li>
+          <li>3 Stages of Production – explain each</li>
+          <li>Micro vs Macro Economics – differences</li>
+          <li>Factors affecting elasticity</li>
+        </ul>
+      </div>
+      <div class="exam-tip">
+        <div class="exam-tip-title">⚡ Most Asked in Module 2</div>
+        <ul>
+          <li>What is TVM? Why is it important?</li>
+          <li>NPV calculation with given cash flows</li>
+          <li>Difference between SLM and DBM</li>
+          <li>Prepare depreciation schedule (SLM)</li>
+          <li>IRR decision rule and calculation</li>
+        </ul>
+      </div>
+      <div class="exam-tip">
+        <div class="exam-tip-title">⚡ Most Asked in Module 3</div>
+        <ul>
+          <li>Prepare Cost Sheet from given data</li>
+          <li>BEP in units, ₹, and % of capacity</li>
+          <li>Calculate Contribution, P/V Ratio, MOS</li>
+          <li>Functions of RBI – list 6 functions</li>
+          <li>Difference between Commercial &amp; Co-op banks</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="bookmarks-panel" id="bookmarks-panel">
+  <div class="bookmarks-panel-header">
+    <div class="bookmarks-panel-title">🔖 My Bookmarks</div>
+    <button class="close-btn" id="close-bookmarks">✕</button>
+  </div>
+  <div id="bookmarks-list"></div>
+</div>
+<div class="overlay" id="overlay"></div>
+
+<footer>
+  <div><strong>Engineering Economics &amp; Costing</strong> — Quick Revision | EEC Study Hub</div>
+  <p style="margin-top:0.5rem;font-size:0.82rem">Study smart, not hard. Good luck on your exam! 🎓</p>
+</footer>
+
+<script src="script.js"></script>
+<script>
+// Mixed quiz from all 3 modules
+const finalQuiz = [
+  // Module 1
+  { question: "Law of Demand shows: ↑Price → ?", options: ["↑ Quantity Demanded", "↓ Quantity Demanded", "No change in demand", "↑ Supply"], correct: 1, explanation: "Inverse relationship – as price rises, quantity demanded falls." },
+  { question: "If Ed = 0.5, the good is:", options: ["Elastic", "Unitary", "Inelastic", "Perfectly elastic"], correct: 2, explanation: "Ed < 1 means inelastic – price change causes less than proportionate change in demand." },
+  { question: "A rational producer operates in:", options: ["Stage I", "Stage II", "Stage III", "Any stage"], correct: 1, explanation: "Stage II: both AP and MP are positive but declining – rational zone of production." },
+  { question: "At maximum TP, MP equals:", options: ["AP", "1", "0", "TP"], correct: 2, explanation: "When TP is at its maximum, the next unit adds nothing – so MP = 0." },
+  { question: "Macroeconomics deals with:", options: ["Individual consumer behaviour", "Single firm pricing", "Aggregate economy – GDP, inflation, monetary policy", "Market for a single product"], correct: 2, explanation: "Macroeconomics studies the aggregate/whole economy – GDP, employment, inflation, fiscal policy." },
+  // Module 2
+  { question: "FV = PV × (1+r)ⁿ. If PV=1000, r=10%, n=2 years, FV=?", options: ["₹1,100", "₹1,200", "₹1,210", "₹1,020"], correct: 2, explanation: "FV = 1000 × (1.10)² = 1000 × 1.21 = ₹1,210." },
+  { question: "NPV of a project = −₹5,000. Decision?", options: ["Accept", "Reject", "Need more info", "Indifferent"], correct: 1, explanation: "Negative NPV means the project doesn't earn the required rate of return – REJECT." },
+  { question: "SLM: Cost=₹1,00,000, Salvage=₹10,000, Life=9 years. Annual Depreciation=?", options: ["₹10,000", "₹9,000", "₹11,000", "₹12,000"], correct: 0, explanation: "(1,00,000 − 10,000) / 9 = 90,000 / 9 = ₹10,000 per year." },
+  { question: "IRR is the rate at which NPV =", options: ["Maximum", "100", "0", "Initial Investment"], correct: 2, explanation: "Internal Rate of Return is the discount rate that makes NPV exactly equal to zero." },
+  { question: "DBM always results in book value that:", options: ["Reaches zero at end of life", "Equals salvage at end", "Never becomes zero", "Increases over time"], correct: 2, explanation: "DBM (WDV method) applies % on reducing balance – book value approaches but never reaches zero." },
+  // Module 3
+  { question: "Contribution = Sales − ?", options: ["Fixed Cost", "Total Cost", "Variable Cost", "Profit"], correct: 2, explanation: "Contribution = Sales − Variable Cost. It covers fixed costs and generates profit." },
+  { question: "P/V Ratio = 40%. Fixed Cost = ₹80,000. BEP in ₹ = ?", options: ["₹32,000", "₹2,00,000", "₹1,20,000", "₹80,000"], correct: 1, explanation: "BEP (₹) = Fixed Cost / PV Ratio = 80,000 / 0.40 = ₹2,00,000." },
+  { question: "Which is NOT an RBI function?", options: ["Issue of notes", "Lender of Last Resort", "Providing retail loans to individuals", "Controller of credit"], correct: 2, explanation: "Providing retail loans is done by commercial banks, not the RBI (central bank)." },
+  { question: "In the cost sheet, Prime Cost =", options: ["Direct Material + Factory Overheads", "Direct Material + Direct Labour + Direct Expenses", "Works Cost + Admin Overheads", "Total Cost − Profit"], correct: 1, explanation: "Prime Cost = Direct Material + Direct Labour + Direct Expenses (3 direct components)." },
+  { question: "Margin of Safety = ₹1,50,000. Actual Sales = ₹5,00,000. BEP Sales = ?", options: ["₹3,50,000", "₹6,50,000", "₹1,50,000", "₹5,00,000"], correct: 0, explanation: "MOS = Actual Sales − BEP Sales → BEP Sales = 5,00,000 − 1,50,000 = ₹3,50,000." },
+  // Mixed
+  { question: "RRBs are jointly owned in ratio (Central:State:Sponsor):", options: ["33:33:34", "50:15:35", "40:20:40", "60:10:30"], correct: 1, explanation: "RRBs: Central Govt 50% + State Govt 15% + Sponsor Bank 35%." },
+  { question: "Which cost is a 'non-cash expense'?", options: ["Labour wages", "Raw material cost", "Depreciation", "Power charges"], correct: 2, explanation: "Depreciation is a non-cash expense – it reduces book value without actual cash outflow." },
+  { question: "Selling price = ₹50, Variable cost = ₹30, FC = ₹1,00,000. BEP units = ?", options: ["2,000", "5,000", "3,333", "10,000"], correct: 1, explanation: "Contribution = 50−30 = ₹20. BEP = 1,00,000/20 = 5,000 units." },
+  { question: "The 'Hurdle Rate' in IRR analysis means:", options: ["Maximum possible IRR", "Minimum required rate of return", "Rate at which NPV is maximum", "Rate charged by banks on loans"], correct: 1, explanation: "Hurdle Rate = minimum required rate of return. Accept project only if IRR ≥ Hurdle Rate." },
+  { question: "Which statement about Co-operative Banks is CORRECT?", options: ["They are profit-driven like commercial banks", "Members are only customers, not owners", "They function on 'no profit, no loss' basis", "They are regulated only by State governments"], correct: 2, explanation: "Co-operative banks work on 'no profit, no loss' basis – members are both owners AND customers." }
+];
+
+document.addEventListener('DOMContentLoaded', () => {
+  initQuiz(finalQuiz);
+});
+</script>
+</body>
+</html>

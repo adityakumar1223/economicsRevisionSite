@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Module 1 – Economics Basics | EEC Study Hub</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo"><div class="logo-icon">📊</div><span>EEC Study Hub</span></a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="module1.html" class="active">Module 1</a>
+      <a href="module2.html">Module 2</a>
+      <a href="module3.html">Module 3</a>
+      <a href="revision.html">Quick Revision</a>
+    </div>
+    <div class="nav-actions">
+      <div class="nav-search-wrap">
+        <span class="nav-search-icon">🔍</span>
+        <input class="nav-search" id="search-input" type="text" placeholder="Search topics…" />
+        <div id="search-results"></div>
+      </div>
+      <button class="btn-icon" id="bookmarks-btn" title="Bookmarks">🔖 <span class="bookmark-count" id="bookmark-count">0</span></button>
+      <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    </div>
+  </div>
+</nav>
+<div class="mobile-nav" id="mobile-nav">
+  <div class="mobile-nav-logo">📊 EEC Study Hub</div>
+  <div class="mobile-nav-links">
+    <a href="index.html">🏠 Home</a>
+    <a href="module1.html">📘 Module 1</a>
+    <a href="module2.html">📗 Module 2</a>
+    <a href="module3.html">📙 Module 3</a>
+    <a href="revision.html">⚡ Quick Revision</a>
+  </div>
+</div>
+<div class="overlay" id="mobile-overlay"></div>
+
+<!-- HERO -->
+<section class="page-hero">
+  <div class="hero-inner">
+    <div class="hero-badge">📘 Module 1</div>
+    <h1 class="hero-title">Economics Basics<br/><span>&amp; Markets</span></h1>
+    <p class="hero-subtitle">Engineering Economics, Demand &amp; Supply, Elasticity, Production Theory — all concepts explained with formulas and examples.</p>
+  </div>
+</section>
+
+<!-- LAYOUT -->
+<div class="module-layout">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="sidebar-title">Topics in Module 1</div>
+    <nav class="sidebar-nav">
+      <a href="#nature-scope">📌 Eng. Economics</a>
+      <a href="#micro-macro">📊 Micro vs Macro</a>
+      <a href="#demand-supply">📈 Demand &amp; Supply</a>
+      <a href="#elasticity">🔄 Elasticity</a>
+      <a href="#production">🏭 Production Theory</a>
+      <a href="#quiz">🧠 Quiz</a>
+    </nav>
+  </aside>
+
+  <!-- CONTENT -->
+  <div class="content-area">
+
+    <!-- ====== TOPIC 1: Nature & Scope ====== -->
+    <div class="topic-section" id="nature-scope">
+      <div class="topic-header">
+        <div class="topic-icon">🏛️</div>
+        <div>
+          <div class="topic-tag">Topic 1</div>
+          <div class="topic-title">Engineering Economics – Nature &amp; Scope</div>
+        </div>
+        <button class="topic-bookmark" data-id="nature-scope" data-title="Engineering Economics – Nature & Scope" data-module="Module 1">🔖 Bookmark</button>
+      </div>
+
+      <p class="topic-desc"><strong>Engineering Economics</strong> is the application of economic principles and evaluation methods to engineering projects and decisions. It combines economic analysis with engineering design to maximize project value and resource efficiency.</p>
+      <p class="topic-desc">Its core purpose is to provide rational decision-making frameworks for selecting among alternative engineering solutions by evaluating their economic feasibility and profitability.</p>
+
+      <div class="key-points">
+        <div class="key-points-title">🌟 Nature of Engineering Economics</div>
+        <ul>
+          <li><strong>Quantitative &amp; Analytical:</strong> Uses NPV, IRR, Payback Period – not just qualitative judgment.</li>
+          <li><strong>Forward-Looking (Dynamic):</strong> Considers future cash flows and long-term consequences.</li>
+          <li><strong>Comparative:</strong> Evaluates multiple alternatives (Option A vs B vs Status Quo).</li>
+          <li><strong>Risk &amp; Uncertainty Aware:</strong> Accounts for inflation, interest rates, market volatility.</li>
+          <li><strong>Multi-Disciplinary:</strong> Combines engineering, economics, finance, and management.</li>
+        </ul>
+      </div>
+
+      <div class="formula-box">
+        <div class="formula">Key Principle: Time Value of Money</div>
+        <div class="formula">₹1 crore today &gt; ₹1 crore in 5 years (at 10% interest)</div>
+        <div class="formula-note">Money has different value at different times due to earning potential (interest/investment returns).</div>
+      </div>
+
+      <h4 style="margin:1.25rem 0 0.75rem;color:var(--dark)">Fundamental Principles</h4>
+      <div class="compare-grid" style="grid-template-columns: repeat(2,1fr)">
+        <div class="compare-col blue">
+          <h4>Economic Principles</h4>
+          <ul>
+            <li>Equivalence – different sums can be equivalent when adjusted for time &amp; interest</li>
+            <li>Time Value of Money – rupee today > rupee tomorrow</li>
+            <li>Relevant Costs Only – ignore sunk costs</li>
+            <li>Separability – financing ≠ investment decision</li>
+          </ul>
+        </div>
+        <div class="compare-col green">
+          <h4>Scope / Applications</h4>
+          <ul>
+            <li>Infrastructure (Roads, Railways, Ports)</li>
+            <li>Energy (Solar, Wind, Thermal)</li>
+            <li>Capital Budget Allocation</li>
+            <li>Equipment Replacement decisions</li>
+            <li>Make vs Buy decisions</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="exam-tip">
+        <div class="exam-tip-title">📝 Exam Important Points</div>
+        <ul>
+          <li>Define Engineering Economics in 2–3 lines with its core purpose.</li>
+          <li>List any 4 features/nature of Engineering Economics.</li>
+          <li>Distinguish between Sunk Cost (ignore it!) and Opportunity Cost (include it!).</li>
+          <li>Capital Costs are one-time upfront; Operating Costs are recurring annual costs.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ====== TOPIC 2: Micro vs Macro ====== -->
+    <div class="topic-section" id="micro-macro">
+      <div class="topic-header">
+        <div class="topic-icon">📊</div>
+        <div>
+          <div class="topic-tag">Topic 2</div>
+          <div class="topic-title">Micro vs Macro Economics</div>
+        </div>
+        <button class="topic-bookmark" data-id="micro-macro" data-title="Micro vs Macro Economics" data-module="Module 1">🔖 Bookmark</button>
+      </div>
+
+      <p class="topic-desc">Economics is broadly divided into two branches: <strong>Microeconomics</strong> (individual level) and <strong>Macroeconomics</strong> (aggregate/national level).</p>
+
+      <table class="styled-table">
+        <thead><tr><th>Aspect</th><th>Microeconomics</th><th>Macroeconomics</th></tr></thead>
+        <tbody>
+          <tr><td>Focus</td><td>Individual units (consumers, firms)</td><td>Aggregate / whole economy</td></tr>
+          <tr><td>Studies</td><td>Consumer behaviour (utility maximization)</td><td>GDP, GNP, Aggregate output</td></tr>
+          <tr><td>Price</td><td>Price of a single commodity</td><td>General price level (inflation/deflation)</td></tr>
+          <tr><td>Policy</td><td>Firm / market decisions</td><td>Monetary policy, Fiscal Policy</td></tr>
+          <tr><td>Example</td><td>Price of onions fell in local market</td><td>India's GDP growth slowed to 6.3%</td></tr>
+        </tbody>
+      </table>
+
+      <div class="key-points">
+        <div class="key-points-title">🌟 Key Branches of Economics</div>
+        <ul>
+          <li><strong>Public Finance:</strong> Govt revenue (taxes) &amp; expenditure (GST, Union Budget)</li>
+          <li><strong>Monetary Economics:</strong> Money market, capital market, RBI policies</li>
+          <li><strong>Environmental Economics:</strong> Pollution control, sustainable development</li>
+          <li><strong>Industrial Economics:</strong> Industrial clusters, determinants of industry</li>
+          <li><strong>Agricultural Economics:</strong> Price determination of farm products</li>
+        </ul>
+      </div>
+
+      <div class="exam-tip">
+        <div class="exam-tip-title">📝 Exam Tip</div>
+        <p>Adam Smith (1776) defined economics as study of <em>wealth</em>. Lionel Robbins (1932) defined it as study of human behavior as a relationship between <em>ends and scarce means with alternative uses</em>.</p>
+      </div>
+    </div>
+
+    <!-- ====== TOPIC 3: Demand & Supply ====== -->
+    <div class="topic-section" id="demand-supply">
+      <div class="topic-header">
+        <div class="topic-icon">📈</div>
+        <div>
+          <div class="topic-tag">Topic 3</div>
+          <div class="topic-title">Demand &amp; Supply Analysis</div>
+        </div>
+        <button class="topic-bookmark" data-id="demand-supply" data-title="Demand & Supply Analysis" data-module="Module 1">🔖 Bookmark</button>
+      </div>
+
+      <h4 style="margin-bottom:0.75rem;color:var(--dark)">📌 Demand</h4>
+      <p class="topic-desc"><strong>Demand</strong> is the quantity of a good or resource that buyers are willing and able to buy under given conditions over a given period of time.</p>
+
+      <div class="formula-box">
+        <div class="formula">Law of Demand: ↑ Price → ↓ Quantity Demanded (Inverse Relationship)</div>
+        <div class="formula">D = f(Pₙ, Pₙ₋₁, Y, T, P, A, E)</div>
+        <div class="formula-note">Pₙ = Price | Y = Income | T = Tastes | P = Population | A = Advertising | E = Expectations</div>
+      </div>
+
+      <div class="key-points">
+        <div class="key-points-title">🌟 Factors Influencing Demand (Shift in Demand Curve)</div>
+        <ul>
+          <li>Prices of substitutes and complements</li>
+          <li>Consumer income (Y)</li>
+          <li>Tastes, fashion &amp; preferences</li>
+          <li>Population size and structure</li>
+          <li>Advertising and promotions</li>
+          <li>Future price expectations</li>
+        </ul>
+      </div>
+
+      <h4 style="margin:1.25rem 0 0.75rem;color:var(--dark)">📌 Supply</h4>
+      <p class="topic-desc"><strong>Supply</strong> is the quantity of a good or resource that sellers are willing and able to offer to the market for sale under a given set of conditions over a specific period of time.</p>
+
+      <div class="formula-box green">
+        <div class="formula">Law of Supply: ↑ Price → ↑ Quantity Supplied (Direct Relationship)</div>
+        <div class="formula-note">Supply curve slopes UPWARD (left to right) — positive relationship between price and supply.</div>
+      </div>
+
+      <h4 style="margin:1.25rem 0 0.75rem;color:var(--dark)">⚖️ Market Equilibrium</h4>
+      <p class="topic-desc">Equilibrium occurs when <strong>Quantity Demanded = Quantity Supplied</strong>. At this point, the market clears and there is no tendency to change.</p>
+
+      <div class="example-box">
+        <div class="example-title">📊 Music Album Equilibrium Example</div>
+        <table class="styled-table">
+          <thead><tr><th>Price (₹)</th><th>Qty Demanded</th><th>Qty Supplied</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>500</td><td>10</td><td>50</td><td>Surplus</td></tr>
+            <tr><td>400</td><td>20</td><td>40</td><td>Surplus</td></tr>
+            <tr style="background:var(--success-light)"><td><strong>300</strong></td><td><strong>30</strong></td><td><strong>30</strong></td><td><strong>✅ Equilibrium</strong></td></tr>
+            <tr><td>200</td><td>40</td><td>20</td><td>Shortage</td></tr>
+            <tr><td>100</td><td>50</td><td>10</td><td>Shortage</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- ====== TOPIC 4: Elasticity ====== -->
+    <div class="topic-section" id="elasticity">
+      <div class="topic-header">
+        <div class="topic-icon">🔄</div>
+        <div>
+          <div class="topic-tag">Topic 4</div>
+          <div class="topic-title">Elasticity of Demand &amp; Supply</div>
+        </div>
+        <button class="topic-bookmark" data-id="elasticity" data-title="Elasticity of Demand & Supply" data-module="Module 1">🔖 Bookmark</button>
+      </div>
+
+      <p class="topic-desc">Elasticity measures the <strong>responsiveness</strong> of quantity demanded/supplied to a change in price, income, or price of related goods.</p>
+
+      <!-- PED -->
+      <h4 style="margin-bottom:0.75rem;color:var(--dark)">1️⃣ Price Elasticity of Demand (PED)</h4>
+      <div class="formula-box">
+        <div class="formula">Ed = % Change in Quantity Demanded / % Change in Price</div>
+        <div class="formula">Ed = (ΔQ/Q) ÷ (ΔP/P)</div>
+        <div class="formula-note">Ed is always negative (inverse relationship), but taken as absolute value.</div>
+      </div>
+
+      <table class="styled-table">
+        <thead><tr><th>Type</th><th>Value of Ed</th><th>Meaning</th><th>Example</th></tr></thead>
+        <tbody>
+          <tr><td>Perfectly Elastic</td><td>Ed = ∞</td><td>Tiny price change → infinite change in Qd</td><td>Perfect substitutes</td></tr>
+          <tr><td>Elastic</td><td>Ed &gt; 1</td><td>% ΔQd &gt; % ΔP</td><td>Luxury goods, cars</td></tr>
+          <tr><td>Unitary Elastic</td><td>Ed = 1</td><td>% ΔQd = % ΔP</td><td>Some consumer goods</td></tr>
+          <tr><td>Inelastic</td><td>Ed &lt; 1</td><td>% ΔQd &lt; % ΔP</td><td>Petrol, salt, medicine</td></tr>
+          <tr><td>Perfectly Inelastic</td><td>Ed = 0</td><td>Price change → No change in Qd</td><td>Life-saving drugs</td></tr>
+        </tbody>
+      </table>
+
+      <div class="example-box">
+        <div class="example-title">📌 Solved Example – PED</div>
+        <div class="example-content">
+          <strong>Q:</strong> Price of X rises from ₹25 to ₹30. Demand falls from 80 to 40 pieces/day. Find PED.<br/>
+          <strong>Sol:</strong> % ΔQ = (80−40)/80 × 100 = <strong>50%</strong><br/>
+          % ΔP = (30−25)/25 × 100 = <strong>20%</strong><br/>
+          <strong>Ed = 50/20 = 2.5 (Elastic)</strong> — For 10% price rise, demand falls 25%.
+        </div>
+      </div>
+
+      <!-- IED -->
+      <h4 style="margin:1.25rem 0 0.75rem;color:var(--dark)">2️⃣ Income Elasticity of Demand (IED)</h4>
+      <div class="formula-box green">
+        <div class="formula">Ei = % Change in Quantity Demanded / % Change in Income</div>
+        <div class="formula-note">Positive Ei = Normal good (demand rises with income) | Negative Ei = Inferior good</div>
+      </div>
+
+      <div class="example-box">
+        <div class="example-title">📌 Solved Example – IED</div>
+        <div class="example-content">
+          <strong>Q:</strong> Average incomes fall by 5%. IED for Brand X = +2.5. Initial sales = 25 million. Find new sales.<br/>
+          <strong>Sol:</strong> % ΔQ = Ei × % ΔY = 2.5 × (−5%) = <strong>−12.5%</strong><br/>
+          New Sales = 25M × (1 − 0.125) = <strong>21.875 million</strong>
+        </div>
+      </div>
+
+      <!-- PES -->
+      <h4 style="margin:1.25rem 0 0.75rem;color:var(--dark)">3️⃣ Price Elasticity of Supply (PES)</h4>
+      <div class="formula-box purple">
+        <div class="formula">Es = % Change in Quantity Supplied / % Change in Price</div>
+        <div class="formula-note">Supply elasticity is always POSITIVE (direct relationship). Supply curve slopes upward.</div>
+      </div>
+
+      <div class="key-points">
+        <div class="key-points-title">🌟 Factors Affecting Elasticity</div>
+        <ul>
+          <li>Number of good substitutes available (more substitutes → more elastic)</li>
+          <li>Degree of necessity (necessities are inelastic)</li>
+          <li>Proportion of budget consumed by item</li>
+          <li>Time period involved (more time → more elastic)</li>
+        </ul>
+      </div>
+
+      <div class="exam-tip">
+        <div class="exam-tip-title">📝 Exam Tips</div>
+        <ul>
+          <li>Petrol is inelastic in SHORT run (no alternatives), more elastic in LONG run.</li>
+          <li>Salt is very inelastic – necessity, no substitutes, small % of budget.</li>
+          <li>Luxury goods are elastic – not essential, can postpone purchase.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ====== TOPIC 5: Production Theory ====== -->
+    <div class="topic-section" id="production">
+      <div class="topic-header">
+        <div class="topic-icon">🏭</div>
+        <div>
+          <div class="topic-tag">Topic 5</div>
+          <div class="topic-title">Production Theory – Short Run</div>
+        </div>
+        <button class="topic-bookmark" data-id="production" data-title="Production Theory – Short Run" data-module="Module 1">🔖 Bookmark</button>
+      </div>
+
+      <p class="topic-desc"><strong>Production</strong> is the process of transforming inputs (factors of production) into outputs (goods/services). The factors of production are: <strong>Land, Labour, Capital, and Organisation</strong>.</p>
+
+      <div class="formula-box">
+        <div class="formula">Production Function: Q = f(K, L)</div>
+        <div class="formula-note">Q = Output | K = Capital | L = Labour | f = functional relationship</div>
+      </div>
+
+      <h4 style="margin:1.25rem 0 0.75rem;color:var(--dark)">📐 Key Concepts</h4>
+      <div class="formula-box green">
+        <div class="formula">Total Product (TP) = Total output produced by all units of a variable factor</div>
+        <div class="formula">Marginal Product (MP) = ΔTP / ΔL  (change in output per additional unit of input)</div>
+        <div class="formula">Average Product (AP) = TP / L  (output per unit of input)</div>
+      </div>
+
+      <h4 style="margin:1.25rem 0 0.75rem;color:var(--dark)">📊 TP, MP, AP Table (Farm Example)</h4>
+      <table class="styled-table">
+        <thead><tr><th>Units of Labour</th><th>TP (Bottles)</th><th>MP</th><th>AP</th><th>Stage</th></tr></thead>
+        <tbody>
+          <tr><td>10</td><td>100</td><td>100</td><td>10</td><td rowspan="3" style="background:#dbeafe;font-weight:700;color:#2563eb;vertical-align:middle">Stage I</td></tr>
+          <tr><td>11</td><td>220</td><td>120</td><td>20</td></tr>
+          <tr><td>12</td><td>360</td><td>140</td><td>30</td></tr>
+          <tr><td>13</td><td>460</td><td>100</td><td>35.38</td><td rowspan="2" style="background:#dcfce7;font-weight:700;color:#16a34a;vertical-align:middle">Stage II ✅</td></tr>
+          <tr><td>14</td><td>460</td><td>0</td><td>32.85</td></tr>
+          <tr><td>15</td><td>420</td><td>-40</td><td>28</td><td style="background:#fee2e2;font-weight:700;color:#dc2626">Stage III</td></tr>
+        </tbody>
+      </table>
+
+      <h4 style="margin:1.25rem 0 0.75rem;color:var(--dark)">🔁 Law of Variable Proportions (Law of Diminishing Returns)</h4>
+      <p class="topic-desc"><em>"With a given state of technology, if the quantity of one factor input is increased while other factors remain fixed, total product will first increase but decrease after a certain point."</em></p>
+
+      <table class="styled-table">
+        <thead><tr><th>Stage</th><th>TP</th><th>MP</th><th>AP</th><th>Rational?</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Stage I</strong></td><td>Increases at increasing rate</td><td>Positive &amp; Increasing, MP &gt; AP</td><td>Increasing</td><td>❌ Not rational (more workers help)</td></tr>
+          <tr><td><strong>Stage II ✅</strong></td><td>Increases at decreasing rate</td><td>Positive but falling, AP &gt; MP</td><td>Falling</td><td>✅ Rational – operate here</td></tr>
+          <tr><td><strong>Stage III</strong></td><td>Diminishing (falling)</td><td>Negative (MP &lt; 0)</td><td>Falling</td><td>❌ Not rational (too many workers)</td></tr>
+        </tbody>
+      </table>
+
+      <div class="key-points">
+        <div class="key-points-title">🌟 Short Run vs Long Run</div>
+        <ul>
+          <li><strong>Short Run:</strong> Some factors are FIXED (e.g., land, machinery), some are VARIABLE (e.g., labour).</li>
+          <li><strong>Long Run:</strong> ALL factors are VARIABLE. No factor is fixed.</li>
+          <li>Law of Diminishing Returns applies ONLY in the Short Run.</li>
+        </ul>
+      </div>
+
+      <div class="exam-tip">
+        <div class="exam-tip-title">📝 Exam Important</div>
+        <ul>
+          <li>Producer operates in <strong>Stage II</strong> – both MP and AP are positive but falling.</li>
+          <li>At the boundary of Stage I and II: <strong>MP = AP</strong></li>
+          <li>At max TP: <strong>MP = 0</strong></li>
+          <li>In Stage III: MP is negative (irrational to produce here).</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ====== QUIZ ====== -->
+    <div class="quiz-section" id="quiz">
+      <div class="quiz-header">
+        <div class="quiz-icon">🧠</div>
+        <div>
+          <div class="quiz-title">Module 1 Quiz</div>
+          <div class="quiz-subtitle">Test your knowledge – 10 MCQs</div>
+        </div>
+      </div>
+      <div id="quiz-container">Loading quiz…</div>
+    </div>
+
+  </div><!-- end content-area -->
+</div><!-- end module-layout -->
+
+<!-- BOOKMARKS PANEL -->
+<div class="bookmarks-panel" id="bookmarks-panel">
+  <div class="bookmarks-panel-header">
+    <div class="bookmarks-panel-title">🔖 My Bookmarks</div>
+    <button class="close-btn" id="close-bookmarks">✕</button>
+  </div>
+  <div id="bookmarks-list"></div>
+</div>
+<div class="overlay" id="overlay"></div>
+
+<footer>
+  <div><strong>Engineering Economics &amp; Costing</strong> — Module 1 | EEC Study Hub</div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+// Module 1 Quiz Data
+const m1Quiz = [
+  {
+    question: "What does Engineering Economics primarily deal with?",
+    options: ["Study of weather patterns", "Application of economic principles to engineering projects", "Study of electrical circuits", "Management of human resources"],
+    correct: 1,
+    explanation: "Engineering Economics applies economic principles and evaluation methods to engineering decisions."
+  },
+  {
+    question: "Law of Demand states that there is a _____ relationship between price and quantity demanded.",
+    options: ["Direct", "Inverse", "No", "Variable"],
+    correct: 1,
+    explanation: "Law of Demand: As price increases, quantity demanded decreases (inverse relationship)."
+  },
+  {
+    question: "At market equilibrium:",
+    options: ["Supply > Demand", "Demand > Supply", "Quantity Demanded = Quantity Supplied", "Price is at maximum"],
+    correct: 2,
+    explanation: "Equilibrium occurs when Quantity Demanded equals Quantity Supplied – the market clears."
+  },
+  {
+    question: "If Price Elasticity of Demand = 2.5, the good is:",
+    options: ["Inelastic", "Unitary elastic", "Elastic", "Perfectly inelastic"],
+    correct: 2,
+    explanation: "Ed > 1 means the good is Elastic – quantity demanded changes more than proportionately to price."
+  },
+  {
+    question: "In which Stage of Production does a rational producer operate?",
+    options: ["Stage I (MP > AP)", "Stage II (AP > MP, both positive)", "Stage III (MP < 0)", "Any stage"],
+    correct: 1,
+    explanation: "A rational producer operates in Stage II where both AP and MP are positive but falling."
+  },
+  {
+    question: "Marginal Product (MP) is:",
+    options: ["TP / L", "ΔTP / ΔL", "AP × L", "TC / Q"],
+    correct: 1,
+    explanation: "MP = ΔTP / ΔL — the change in total product due to one additional unit of labour."
+  },
+  {
+    question: "Which branch of economics studies individual consumer and producer behaviour?",
+    options: ["Macroeconomics", "Public Finance", "Microeconomics", "Monetary Economics"],
+    correct: 2,
+    explanation: "Microeconomics deals with individual units – consumers (utility max) and producers (profit max)."
+  },
+  {
+    question: "Salt has very inelastic demand because:",
+    options: ["It is a luxury good", "It has many substitutes", "It is a necessity with no close substitutes", "Its price is very high"],
+    correct: 2,
+    explanation: "Necessities with no close substitutes have inelastic demand – small % of budget, essential item."
+  },
+  {
+    question: "In the Long Run, which statement is correct?",
+    options: ["All inputs are fixed", "Only capital is variable", "All inputs are variable", "Only labour is fixed"],
+    correct: 2,
+    explanation: "In the Long Run, ALL factors of production are variable – no factor is fixed."
+  },
+  {
+    question: "Law of Demand shows the demand curve slopes:",
+    options: ["Upward (left to right)", "Downward (left to right)", "Horizontal", "Vertical"],
+    correct: 1,
+    explanation: "The demand curve slopes downward – inverse relationship between price and quantity demanded."
+  }
+];
+
+document.addEventListener('DOMContentLoaded', () => {
+  initQuiz(m1Quiz);
+});
+</script>
+</body>
+</html>

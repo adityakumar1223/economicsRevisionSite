@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Module 3 – Cost, BEP & Banking | EEC Study Hub</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo"><div class="logo-icon">📊</div><span>EEC Study Hub</span></a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="module1.html">Module 1</a>
+      <a href="module2.html">Module 2</a>
+      <a href="module3.html" class="active">Module 3</a>
+      <a href="revision.html">Quick Revision</a>
+    </div>
+    <div class="nav-actions">
+      <div class="nav-search-wrap">
+        <span class="nav-search-icon">🔍</span>
+        <input class="nav-search" id="search-input" type="text" placeholder="Search topics…" />
+        <div id="search-results"></div>
+      </div>
+      <button class="btn-icon" id="bookmarks-btn">🔖 <span class="bookmark-count" id="bookmark-count">0</span></button>
+      <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    </div>
+  </div>
+</nav>
+<div class="mobile-nav" id="mobile-nav">
+  <div class="mobile-nav-logo">📊 EEC Study Hub</div>
+  <div class="mobile-nav-links">
+    <a href="index.html">🏠 Home</a>
+    <a href="module1.html">📘 Module 1</a>
+    <a href="module2.html">📗 Module 2</a>
+    <a href="module3.html">📙 Module 3</a>
+    <a href="revision.html">⚡ Quick Revision</a>
+  </div>
+</div>
+<div class="overlay" id="mobile-overlay"></div>
+
+<section class="page-hero" style="background:linear-gradient(135deg,#064e3b,#16a34a,#0891b2)">
+  <div class="hero-inner">
+    <div class="hero-badge">📙 Module 3</div>
+    <h1 class="hero-title">Cost, BEP<br/><span>&amp; Indian Banking</span></h1>
+    <p class="hero-subtitle">Cost Concepts, Cost Sheet, Break-Even Analysis, P/V Ratio, and the Indian Banking System (RBI) — all in one place.</p>
+  </div>
+</section>
+
+<div class="module-layout">
+  <aside class="sidebar">
+    <div class="sidebar-title">Topics in Module 3</div>
+    <nav class="sidebar-nav">
+      <a href="#cost-concepts">💰 Cost Concepts</a>
+      <a href="#cost-sheet">📋 Cost Sheet</a>
+      <a href="#bep">📊 Break-Even Analysis</a>
+      <a href="#banking">🏦 Banking System</a>
+      <a href="#quiz">🧠 Quiz</a>
+    </nav>
+  </aside>
+
+  <div class="content-area">
+
+    <!-- ====== COST CONCEPTS ====== -->
+    <div class="topic-section" id="cost-concepts">
+      <div class="topic-header">
+        <div class="topic-icon" style="background:var(--success-light);color:var(--success)">💰</div>
+        <div>
+          <div class="topic-tag">Topic 1</div>
+          <div class="topic-title">Cost Concepts</div>
+        </div>
+        <button class="topic-bookmark" data-id="cost-concepts" data-title="Cost Concepts" data-module="Module 3">🔖 Bookmark</button>
+      </div>
+
+      <p class="topic-desc">Understanding different types of costs is fundamental to cost accounting and business decision-making. Costs can be classified in multiple ways.</p>
+
+      <h4 style="margin-bottom:0.75rem;color:var(--dark)">1️⃣ Based on Behavior (Fixed vs Variable)</h4>
+      <div class="compare-grid" style="grid-template-columns:repeat(3,1fr)">
+        <div class="compare-col blue">
+          <h4>Fixed Costs</h4>
+          <ul>
+            <li>Do NOT change as output increases</li>
+            <li>Remain constant in the short run</li>
+            <li>Examples: Rent, Insurance, Machinery, Furniture</li>
+          </ul>
+        </div>
+        <div class="compare-col green">
+          <h4>Variable Costs</h4>
+          <ul>
+            <li>DO change as output increases</li>
+            <li>Proportional to production level</li>
+            <li>Examples: Raw Material, Labour, Power</li>
+          </ul>
+        </div>
+        <div class="compare-col purple">
+          <h4>Semi-Variable</h4>
+          <ul>
+            <li>Fixed up to a level, then variable</li>
+            <li>Partly fixed + partly variable</li>
+            <li>Examples: Electricity, Office costs</li>
+          </ul>
+        </div>
+      </div>
+
+      <h4 style="margin:1.25rem 0 0.75rem;color:var(--dark)">2️⃣ Total, Average &amp; Marginal Costs</h4>
+      <div class="formula-box">
+        <div class="formula">Total Cost (TC) = Total Fixed Cost (TFC) + Total Variable Cost (TVC)</div>
+        <div class="formula">Average Cost (AC) = TC / Q  (cost per unit)</div>
+        <div class="formula">Average Fixed Cost (AFC) = TFC / Q</div>
+        <div class="formula">Average Variable Cost (AVC) = TVC / Q</div>
+        <div class="formula">Marginal Cost (MC) = ΔTC / ΔQ  (additional cost of one more unit)</div>
+      </div>
+
+      <div class="example-box">
+        <div class="example-title">📌 Solved Cost Table (TFC = ₹500)</div>
+        <table class="styled-table">
+          <thead><tr><th>Q</th><th>TFC</th><th>TVC</th><th>TC</th><th>AFC</th><th>AVC</th><th>AC</th><th>MC</th></tr></thead>
+          <tbody>
+            <tr><td>0</td><td>500</td><td>0</td><td>500</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+            <tr><td>1</td><td>500</td><td>100</td><td>600</td><td>500</td><td>100</td><td>600</td><td>100</td></tr>
+            <tr><td>2</td><td>500</td><td>180</td><td>680</td><td>250</td><td>90</td><td>340</td><td>80</td></tr>
+            <tr><td>3</td><td>500</td><td>250</td><td>750</td><td>167</td><td>83</td><td>250</td><td>70</td></tr>
+            <tr><td>4</td><td>500</td><td>310</td><td>810</td><td>125</td><td>77.5</td><td>202.5</td><td>60</td></tr>
+            <tr><td>5</td><td>500</td><td>380</td><td>880</td><td>100</td><td>76</td><td>176</td><td>70</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="key-points">
+        <div class="key-points-title">🌟 Important Cost Relationships</div>
+        <ul>
+          <li>AFC always DECREASES as output increases (fixed cost spread over more units).</li>
+          <li>AVC is U-shaped (initially falls, then rises) due to Law of Variable Proportions.</li>
+          <li>MC = AVC when AVC is at its minimum.</li>
+          <li>MC cuts both AVC and ATC at their minimum points.</li>
+          <li>Sunk Cost = Already incurred, cannot be recovered → IGNORE in decisions.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ====== COST SHEET ====== -->
+    <div class="topic-section" id="cost-sheet">
+      <div class="topic-header">
+        <div class="topic-icon" style="background:var(--success-light);color:var(--success)">📋</div>
+        <div>
+          <div class="topic-tag">Topic 2</div>
+          <div class="topic-title">Cost Sheet – Structure &amp; Preparation</div>
+        </div>
+        <button class="topic-bookmark" data-id="cost-sheet" data-title="Cost Sheet Structure" data-module="Module 3">🔖 Bookmark</button>
+      </div>
+
+      <p class="topic-desc">A <strong>Cost Sheet</strong> is a statement showing the total cost of production of a product or service, broken down into its components. It helps determine the selling price and profit/loss.</p>
+
+      <div class="formula-box green">
+        <div class="formula">Prime Cost = Direct Material + Direct Labour + Direct Expenses</div>
+        <div class="formula">Works Cost = Prime Cost + Factory/Works Overheads</div>
+        <div class="formula">Cost of Production = Works Cost + Administration Overheads</div>
+        <div class="formula">Cost of Goods Sold = Cost of Production + Opening Finished Stock − Closing Finished Stock</div>
+        <div class="formula">Total Cost (Cost of Sales) = Cost of Goods Sold + Selling &amp; Distribution Overheads</div>
+        <div class="formula">Selling Price = Total Cost + Profit</div>
+      </div>
+
+      <h4 style="margin:1.25rem 0 0.75rem;color:var(--dark)">📋 Cost Sheet Format</h4>
+      <table class="styled-table">
+        <thead><tr><th>Item</th><th>₹</th><th>₹</th></tr></thead>
+        <tbody>
+          <tr style="background:var(--primary-light)"><td colspan="3"><strong>1. PRIME COST</strong></td></tr>
+          <tr><td>Opening Stock of Raw Material</td><td>xxx</td><td></td></tr>
+          <tr><td>+ Purchases of Raw Material</td><td>xxx</td><td></td></tr>
+          <tr><td>+ Carriage Inward</td><td>xxx</td><td></td></tr>
+          <tr><td>− Closing Stock of Raw Material</td><td>(xxx)</td><td></td></tr>
+          <tr><td><strong>= Raw Material Consumed</strong></td><td></td><td><strong>xxx</strong></td></tr>
+          <tr><td>+ Direct Labour (Wages)</td><td></td><td>xxx</td></tr>
+          <tr><td>+ Direct Expenses</td><td></td><td>xxx</td></tr>
+          <tr style="background:var(--success-light)"><td><strong>= PRIME COST</strong></td><td></td><td><strong>xxx</strong></td></tr>
+          <tr style="background:var(--primary-light)"><td colspan="3"><strong>2. WORKS COST</strong></td></tr>
+          <tr><td>+ Factory Overheads (Power, Consumables, Depreciation, Repairs)</td><td></td><td>xxx</td></tr>
+          <tr><td>+ Opening WIP − Closing WIP</td><td></td><td>xxx</td></tr>
+          <tr style="background:var(--success-light)"><td><strong>= WORKS/FACTORY COST</strong></td><td></td><td><strong>xxx</strong></td></tr>
+          <tr style="background:var(--primary-light)"><td colspan="3"><strong>3. COST OF PRODUCTION</strong></td></tr>
+          <tr><td>+ Administration Overheads (Office salary, Printing, Legal charges)</td><td></td><td>xxx</td></tr>
+          <tr style="background:var(--success-light)"><td><strong>= COST OF PRODUCTION</strong></td><td></td><td><strong>xxx</strong></td></tr>
+          <tr style="background:var(--primary-light)"><td colspan="3"><strong>4. COST OF GOODS SOLD</strong></td></tr>
+          <tr><td>+ Opening Finished Stock − Closing Finished Stock</td><td></td><td>xxx</td></tr>
+          <tr style="background:var(--success-light)"><td><strong>= COST OF GOODS SOLD</strong></td><td></td><td><strong>xxx</strong></td></tr>
+          <tr style="background:var(--primary-light)"><td colspan="3"><strong>5. TOTAL COST / COST OF SALES</strong></td></tr>
+          <tr><td>+ Selling &amp; Distribution Overheads (Carriage outward, Freight, Entertainment, Warehousing)</td><td></td><td>xxx</td></tr>
+          <tr style="background:var(--warning-light)"><td><strong>= TOTAL COST (Cost of Sales)</strong></td><td></td><td><strong>xxx</strong></td></tr>
+          <tr><td>+ Profit</td><td></td><td>xxx</td></tr>
+          <tr style="background:#dcfce7"><td><strong>= SELLING PRICE</strong></td><td></td><td><strong>xxx</strong></td></tr>
+        </tbody>
+      </table>
+
+      <div class="example-box">
+        <div class="example-title">📌 Problem 2 – Cost Sheet (from your assessment file)</div>
+        <div class="example-content" style="font-size:0.85rem">
+          <strong>Given:</strong> Opening Stock: RM ₹40,350 | WIP ₹15,000 | Finished ₹35,590<br/>
+          Materials purchased ₹2,50,000 | Wages ₹2,00,000 | Carriage inward ₹2,000 | Consumables ₹10,000 | Storekeeper wages ₹7,000 | Depreciation ₹10,000 | Repairs ₹5,010 | Office Mgr Salary ₹10,000 | Office Staff Salary ₹20,500 | Printing ₹10,000 | Power ₹10,500 | Office Lighting ₹2,000 | Carriage outward ₹3,000 | Freight ₹5,000 | Entertainment ₹2,500 | Warehousing ₹1,500 | Legal ₹2,000 | Exhibition ₹6,000<br/>
+          Closing: RM ₹35,000 | WIP ₹14,500 | Finished ₹40,030 | Profit = 25% on Total Cost<br/><br/>
+          <em>Note: Prepare the full cost sheet following the format above. Materials destroyed by fire (₹5,000) is an abnormal loss – shown separately or added to factory overheads depending on convention.</em>
+        </div>
+      </div>
+
+      <div class="key-points">
+        <div class="key-points-title">🌟 Classification of Overheads</div>
+        <ul>
+          <li><strong>Factory/Works Overheads:</strong> Power, Consumables, Depreciation of Plant, Repairs, Storekeeper wages</li>
+          <li><strong>Admin Overheads:</strong> Office Manager salary, Staff salary, Printing &amp; Stationary, Legal charges, Office lighting</li>
+          <li><strong>Selling &amp; Distribution:</strong> Carriage outward, Freight, Entertainment, Warehousing, Exhibition expenses</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ====== BEP ====== -->
+    <div class="topic-section" id="bep">
+      <div class="topic-header">
+        <div class="topic-icon" style="background:var(--warning-light);color:var(--warning)">📊</div>
+        <div>
+          <div class="topic-tag">Topic 3</div>
+          <div class="topic-title">Break-Even Analysis (BEP)</div>
+        </div>
+        <button class="topic-bookmark" data-id="bep" data-title="Break-Even Analysis (BEP)" data-module="Module 3">🔖 Bookmark</button>
+      </div>
+
+      <p class="topic-desc">The <strong>Break-Even Point (BEP)</strong> is the point at which Total Cost = Total Revenue. There is no net profit or loss — the business has "broken even." It is a crucial decision-making tool for pricing and production planning.</p>
+
+      <div class="formula-box">
+        <div class="formula">Contribution = Sales − Variable Cost</div>
+        <div class="formula">P/V Ratio (Profit Volume Ratio) = Contribution / Sales × 100</div>
+        <div class="formula">BEP (Units) = Fixed Cost / Contribution per unit</div>
+        <div class="formula">BEP (₹ / Sales Value) = Fixed Cost / P/V Ratio</div>
+        <div class="formula">BEP (% of capacity) = Fixed Cost / Total Contribution × 100</div>
+        <div class="formula">Margin of Safety = Actual Sales − Break-Even Sales</div>
+        <div class="formula">Desired Sales = (Fixed Cost + Desired Profit) / P/V Ratio</div>
+      </div>
+
+      <!-- Example 1 -->
+      <div class="example-box">
+        <div class="example-title">📌 Illustration 1 (from your notes)</div>
+        <div class="example-content">
+          Output = 3,000 units | Selling Price = ₹30/unit | Variable Cost = ₹20/unit | Fixed Cost = ₹20,000<br/>
+          <br/>
+          <strong>Contribution per unit = ₹30 − ₹20 = ₹10</strong><br/>
+          <strong>BEP (Units) = ₹20,000 / ₹10 = 2,000 units</strong><br/>
+          <strong>BEP (₹) = 2,000 × ₹30 = ₹60,000</strong><br/>
+          P/V Ratio = 10/30 × 100 = <strong>33.33%</strong><br/>
+          Margin of Safety = (3,000 − 2,000) × ₹30 = <strong>₹30,000</strong>
+        </div>
+      </div>
+
+      <!-- Example 2 -->
+      <div class="example-box">
+        <div class="example-title">📌 Illustration 2 – with P/V Ratio (from your notes)</div>
+        <div class="example-content">
+          Fixed Expenses = ₹90,000<br/>
+          Variable Cost/unit: Direct Material ₹5 + Direct Labour ₹2 + Direct Overheads (100% of DL) ₹2 = ₹9<br/>
+          Selling Price/unit = ₹12<br/>
+          <br/>
+          <strong>Contribution/unit = ₹12 − ₹9 = ₹3</strong><br/>
+          <strong>P/V Ratio = 3/12 × 100 = 25%</strong><br/>
+          <strong>BEP (₹) = Fixed Cost / PV Ratio = ₹90,000 / 0.25 = ₹3,60,000</strong><br/>
+          BEP (Units) = ₹90,000 / ₹3 = 30,000 units<br/>
+          Sales to earn Profit of ₹4,50,000:<br/>
+          <strong>Desired Sales = (₹90,000 + ₹4,50,000) / 25% = ₹21,60,000</strong>
+        </div>
+      </div>
+
+      <!-- Example 3 -->
+      <div class="example-box">
+        <div class="example-title">📌 Illustration 3 (from your notes)</div>
+        <div class="example-content">
+          Sales = ₹8,00,000 | Fixed Cost = ₹3,60,000 | Variable Cost = ₹5,60,000<br/>
+          <br/>
+          Contribution = ₹8,00,000 − ₹5,60,000 = <strong>₹2,40,000</strong><br/>
+          P/V Ratio = ₹2,40,000 / ₹8,00,000 × 100 = <strong>30%</strong><br/>
+          <strong>BEP (₹) = ₹3,60,000 / 30% = ₹12,00,000</strong><br/>
+          Sales for Profit of ₹2,40,000:<br/>
+          <strong>= (₹3,60,000 + ₹2,40,000) / 30% = ₹20,00,000</strong>
+        </div>
+      </div>
+
+      <div class="key-points">
+        <div class="key-points-title">🌟 Key BEP Points</div>
+        <ul>
+          <li>At BEP: Total Revenue = Total Cost → Zero Profit/Loss</li>
+          <li>Higher P/V Ratio = Better profitability</li>
+          <li>Higher Margin of Safety = More buffer before losses begin</li>
+          <li>BEP ↑ when Fixed Costs ↑ or Contribution ↓</li>
+          <li>BEP ↓ when Selling Price ↑ or Variable Cost ↓</li>
+        </ul>
+      </div>
+
+      <div class="exam-tip">
+        <div class="exam-tip-title">📝 Exam Must-Know</div>
+        <ul>
+          <li>Contribution = Sales − Variable Cost (NOT profit!)</li>
+          <li>P/V Ratio and Contribution are the KEY to all BEP calculations.</li>
+          <li>BEP in units uses Contribution per unit. BEP in ₹ uses P/V Ratio.</li>
+          <li>Margin of Safety = how much sales can fall before a loss occurs.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ====== BANKING ====== -->
+    <div class="topic-section" id="banking">
+      <div class="topic-header">
+        <div class="topic-icon" style="background:var(--primary-light);color:var(--primary)">🏦</div>
+        <div>
+          <div class="topic-tag">Topic 4</div>
+          <div class="topic-title">Indian Banking System &amp; RBI</div>
+        </div>
+        <button class="topic-bookmark" data-id="banking" data-title="Indian Banking System & RBI" data-module="Module 3">🔖 Bookmark</button>
+      </div>
+
+      <p class="topic-desc">The Indian banking system is headed by the <strong>Reserve Bank of India (RBI)</strong>, which is the central banking institution that controls monetary policy. Banks are classified into Scheduled and Unscheduled banks.</p>
+
+      <h4 style="margin-bottom:0.75rem;color:var(--dark)">🏗️ Structure of Indian Banking System</h4>
+      <div style="background:var(--bg);border-radius:var(--radius-sm);padding:1.25rem;font-size:0.88rem;line-height:2">
+        <div style="text-align:center;font-weight:800;font-size:1rem;color:var(--primary);margin-bottom:0.5rem">🏦 RBI (Reserve Bank of India)</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:0.5rem">
+          <div style="background:var(--primary-light);border-radius:8px;padding:1rem">
+            <div style="font-weight:700;color:var(--primary);margin-bottom:0.5rem">Scheduled Banks</div>
+            <div style="color:var(--text)">
+              <strong>Commercial Banks:</strong><br/>
+              • Public Sector Banks (SBI, PNB, Canara)<br/>
+              • Private Sector Banks (ICICI, HDFC, Axis)<br/>
+              • Foreign Banks (Citi, HSBC, Standard Chartered)<br/>
+              • Regional Rural Banks (RRBs)<br/>
+              <br/>
+              <strong>Co-operative Banks</strong>
+            </div>
+          </div>
+          <div style="background:var(--border);border-radius:8px;padding:1rem">
+            <div style="font-weight:700;color:var(--dark);margin-bottom:0.5rem">Unscheduled Banks</div>
+            <div style="color:var(--text-light)">Not included in the 2nd Schedule of the RBI Act.</div>
+          </div>
+        </div>
+      </div>
+
+      <h4 style="margin:1.25rem 0 0.75rem;color:var(--dark)">🏦 Types of Commercial Banks</h4>
+      <table class="styled-table">
+        <thead><tr><th>Type</th><th>Major Shareholders</th><th>Major Players</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Public Sector Banks</strong></td><td>Government of India</td><td>SBI, PNB, Canara Bank, Bank of Baroda, Bank of India</td></tr>
+          <tr><td><strong>Private Sector Banks</strong></td><td>Private Individuals</td><td>ICICI, HDFC, Axis Bank, Kotak Mahindra, Yes Bank</td></tr>
+          <tr><td><strong>Foreign Banks</strong></td><td>Foreign Entity</td><td>Standard Chartered, Citi Bank, HSBC, Deutsche Bank</td></tr>
+          <tr><td><strong>Regional Rural Banks</strong></td><td>Govt (50%) + State (15%) + Sponsor Bank (35%)</td><td>Prathama Bank (1st RRB, Moradabad, UP)</td></tr>
+        </tbody>
+      </table>
+
+      <h4 style="margin:1.25rem 0 0.75rem;color:var(--dark)">🤝 Co-operative Banks</h4>
+      <div class="key-points">
+        <div class="key-points-title">🌟 Key Features of Co-operative Banks</div>
+        <ul>
+          <li>Members are BOTH owners AND customers of their bank</li>
+          <li>Created by people of same local/professional community</li>
+          <li>Function on <strong>"No profit, No loss"</strong> basis</li>
+          <li>Primary financiers of agricultural activities and small-scale industries</li>
+          <li>Specialists in agriculture-related products</li>
+          <li>First co-operative bank: <strong>Anyonya Co-operative Bank (ACBL)</strong> – Vadodara, Gujarat</li>
+        </ul>
+      </div>
+
+      <h4 style="margin:1.25rem 0 0.75rem;color:var(--dark)">🏛️ Reserve Bank of India (RBI)</h4>
+      <div class="key-points">
+        <div class="key-points-title">🌟 Key Facts about RBI</div>
+        <ul>
+          <li>Established: <strong>1st April 1935</strong></li>
+          <li>Nationalised: <strong>1949</strong> (after Independence in 1947)</li>
+          <li>Controls the monetary policy of the Indian Rupee</li>
+          <li>Central Board: 21 members — Governor + 4 Deputy Governors + 2 Finance Ministry reps + 10 govt-nominated + 4 local board directors</li>
+        </ul>
+      </div>
+
+      <h4 style="margin:1.25rem 0 0.75rem;color:var(--dark)">⚙️ Functions of RBI (Central Bank)</h4>
+      <div class="compare-grid">
+        <div class="compare-col blue">
+          <h4>Primary Functions</h4>
+          <ul>
+            <li>Issue of notes and coins</li>
+            <li>Banker to banks (Bank of banks)</li>
+            <li>Bank of Government</li>
+            <li>Controller of foreign exchange</li>
+          </ul>
+        </div>
+        <div class="compare-col green">
+          <h4>Other Functions</h4>
+          <ul>
+            <li>Govt's agent and adviser</li>
+            <li>Controller of credit and money supply</li>
+            <li>Authority of central clearance</li>
+            <li>Lender of Last Resort</li>
+          </ul>
+        </div>
+      </div>
+
+      <h4 style="margin:1.25rem 0 0.75rem;color:var(--dark)">💳 Types of Banking Business</h4>
+      <table class="styled-table">
+        <thead><tr><th>Business Segment</th><th>Description</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Retail Banking</strong></td><td>Loans to individuals: Housing, Auto, Education, Personal loans; small businesses</td></tr>
+          <tr><td><strong>Wholesale Banking</strong></td><td>Loans to mid/large corporates: Project Finance, Working Capital, Term Loans, Lease Finance</td></tr>
+          <tr><td><strong>Treasury Operations</strong></td><td>Investment in bonds, equity, Mutual Funds, commodities, forex operations</td></tr>
+          <tr><td><strong>Other Activities</strong></td><td>Hire purchase, leasing, merchant banking, syndication services</td></tr>
+        </tbody>
+      </table>
+
+      <h4 style="margin:1.25rem 0 0.75rem;color:var(--dark)">💸 How Banks Create Money (Credit Creation)</h4>
+      <div class="formula-box">
+        <div class="formula">Cash Reserve Ratio (CRR) = Amount kept with RBI as % of deposits</div>
+        <div class="formula">Loan given = Deposits × (1 − CRR)</div>
+        <div class="formula-note">Example: CRR = 10%. Deposit = ₹10 lakh. Loan = ₹9 lakh. That ₹9 lakh deposited in another bank creates further loans — multiplying money in the economy.</div>
+      </div>
+
+      <div class="exam-tip">
+        <div class="exam-tip-title">📝 Major Problems Faced by Indian Banks</div>
+        <ul>
+          <li>Losses in Rural Branches</li>
+          <li>Large Over-Dues &amp; Non-Performing Assets (NPA)</li>
+          <li>Competition from Non-Banking Financial Institutions (NBFCs)</li>
+          <li>Competition with Foreign Banks</li>
+          <li>Political Pressures &amp; Bureaucratisation</li>
+          <li>Gap between Promise and Performance</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- QUIZ -->
+    <div class="quiz-section" id="quiz">
+      <div class="quiz-header">
+        <div class="quiz-icon">🧠</div>
+        <div><div class="quiz-title">Module 3 Quiz</div><div class="quiz-subtitle">Cost, BEP &amp; Banking – 10 MCQs</div></div>
+      </div>
+      <div id="quiz-container">Loading quiz…</div>
+    </div>
+
+  </div>
+</div>
+
+<div class="bookmarks-panel" id="bookmarks-panel">
+  <div class="bookmarks-panel-header">
+    <div class="bookmarks-panel-title">🔖 My Bookmarks</div>
+    <button class="close-btn" id="close-bookmarks">✕</button>
+  </div>
+  <div id="bookmarks-list"></div>
+</div>
+<div class="overlay" id="overlay"></div>
+
+<footer>
+  <div><strong>Engineering Economics &amp; Costing</strong> — Module 3 | EEC Study Hub</div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+const m3Quiz = [
+  {
+    question: "Fixed Costs are costs that:",
+    options: ["Change with every unit of output", "Remain constant regardless of output level", "Are incurred only once in the firm's life", "Include raw materials only"],
+    correct: 1,
+    explanation: "Fixed costs do NOT change as output increases. Examples: Rent, Insurance, Machinery."
+  },
+  {
+    question: "Contribution = ?",
+    options: ["Sales − Fixed Cost", "Sales − Variable Cost", "Fixed Cost − Variable Cost", "Total Cost − Fixed Cost"],
+    correct: 1,
+    explanation: "Contribution = Sales − Variable Cost. It is the amount available to cover fixed costs and earn profit."
+  },
+  {
+    question: "P/V Ratio formula is:",
+    options: ["Fixed Cost / Sales", "Contribution / Sales × 100", "Sales / Variable Cost", "Profit / Fixed Cost"],
+    correct: 1,
+    explanation: "P/V Ratio = Contribution / Sales × 100. It shows the percentage of each rupee of sales available to cover fixed costs."
+  },
+  {
+    question: "BEP (Units) = ?",
+    options: ["Fixed Cost / P/V Ratio", "Fixed Cost / Contribution per unit", "Variable Cost / Selling Price", "Total Cost / Units"],
+    correct: 1,
+    explanation: "BEP in units = Fixed Cost / Contribution per unit. At this output level, TC = TR."
+  },
+  {
+    question: "Margin of Safety = ?",
+    options: ["Actual Sales − BEP Sales", "BEP Sales − Actual Sales", "Fixed Cost − Variable Cost", "Contribution − Profit"],
+    correct: 0,
+    explanation: "Margin of Safety = Actual Sales − Break-Even Sales. It shows how much sales can fall before a loss occurs."
+  },
+  {
+    question: "RBI was established on:",
+    options: ["15th August 1947", "26th January 1950", "1st April 1935", "1st January 1949"],
+    correct: 2,
+    explanation: "The Reserve Bank of India was established on 1st April 1935 and nationalised in 1949."
+  },
+  {
+    question: "Co-operative banks function on the basis of:",
+    options: ["Maximum profit", "No profit, No loss", "Government grants", "Foreign investment"],
+    correct: 1,
+    explanation: "Co-operative banks operate on 'No profit, No loss' basis – members are both owners and customers."
+  },
+  {
+    question: "Total Cost (TC) = ?",
+    options: ["TFC + TVC", "TFC − TVC", "TVC / Quantity", "AFC × Quantity"],
+    correct: 0,
+    explanation: "TC = TFC (Total Fixed Cost) + TVC (Total Variable Cost)."
+  },
+  {
+    question: "Selling price = ₹30, Variable cost = ₹18, Fixed cost = ₹60,000. BEP in units = ?",
+    options: ["3,333 units", "5,000 units", "2,000 units", "6,000 units"],
+    correct: 1,
+    explanation: "Contribution = 30−18 = ₹12. BEP = 60,000/12 = 5,000 units."
+  },
+  {
+    question: "Regional Rural Banks (RRBs) are jointly owned by Central Govt, State Govt and Sponsor Bank in ratio:",
+    options: ["33:33:34", "40:20:40", "50:15:35", "60:20:20"],
+    correct: 2,
+    explanation: "RRBs ownership: Central Govt 50% + State Govt 15% + Sponsor Bank 35% = 100%."
+  }
+];
+
+document.addEventListener('DOMContentLoaded', () => {
+  initQuiz(m3Quiz);
+});
+</script>
+</body>
+</html>
